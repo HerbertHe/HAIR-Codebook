@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dwin_17_mx_8_17_26",
+    "wig_id": "222884bd-06a0-5939-9055-537607066e83",
+    "brand": "Dwin",
+    "model": "Dwin_17_mx_8_17_26",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Dwin/Dwin_17_mx_8_17_26/Dwin_17_mx_8_17_26.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dwin_17_mx_8_17_26.ir",
+    "converted_from_sha256": "ac81700b73a9e8b8d0c682c6b7f6ffb8e4aa79adc6daeb4836cf000472b76c34",
+    "signals": [
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 0025 0000 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 0046 000A 0046 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0683 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0046 000A 0046 000A 0046 000A 001E 000A 0046 000A 06AF",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0025 0000 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 0046 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0683 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 001E 000A 0046 000A 001E 000A 0046 000A 0046 000A 0046 000A 001E 000A 0046 000A 06AF",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0025 0000 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0683 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 0046 000A 001E 000A 0046 000A 001E 000A 0046 000A 0046 000A 0046 000A 001E 000A 0046 000A 06AF",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0025 0000 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0046 000A 001E 000A 0046 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0683 000A 0046 000A 001E 000A 001E 000A 001E 000A 001E 000A 001E 000A 0046 000A 001E 000A 0046 000A 001E 000A 0046 000A 0046 000A 0046 000A 001E 000A 0046 000A 06AF",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

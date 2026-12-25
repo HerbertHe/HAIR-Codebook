@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Mastercool_MCP59",
+    "wig_id": "71809ac9-3309-529b-9203-33ea3bcc39d4",
+    "brand": "Mastercool",
+    "model": "Mastercool_MCP59",
+    "kind": "ac",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/ACs/Mastercool/Mastercool_MCP59.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Mastercool_MCP59.ir",
+    "converted_from_sha256": "2b746f6a929353e91a73b51db5dad8815a003a833f4724ea273acf2bce511b5c",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0018 0000 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0029 0015 0015 0029 0015 0029 0015 0029 0015 0122 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0029 0015 0015 0029 0015 0029 0015 0029 0015 0122",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan",
+            "pronto": "0000 006D 0018 0000 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0015 0029 0015 0029 0029 0015 0015 0029 0015 0122 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0015 0029 0015 0029 0029 0015 0015 0029 0015 0122",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Pump",
+            "pronto": "0000 006D 0018 0000 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0015 0029 0029 0015 0015 0029 0015 0029 0015 0122 0029 0015 0029 0015 0015 0029 0029 0015 0029 0015 0015 0029 0015 0029 0015 0029 0029 0015 0015 0029 0015 0029 0015 0122",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

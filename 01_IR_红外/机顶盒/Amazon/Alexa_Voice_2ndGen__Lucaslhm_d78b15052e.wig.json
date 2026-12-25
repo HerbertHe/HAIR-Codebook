@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Amazon Alexa_Voice_2ndGen",
+    "wig_id": "2560e96e-6188-5640-a7bc-ccf30022ce20",
+    "brand": "Amazon",
+    "model": "Alexa_Voice_2ndGen",
+    "kind": "settopbox",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Streaming_Devices/Amazon/Alexa_Voice_2ndGen.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Alexa_Voice_2ndGen.ir",
+    "converted_from_sha256": "d78b15052e231b75f6d4782c49a471194414f07e8e6954d8ab4fde6f8b56c0a2",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_Up",
+            "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_Down",
+            "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Mute",
+            "pronto": "0000 0073 000C 0000 0020 0020 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

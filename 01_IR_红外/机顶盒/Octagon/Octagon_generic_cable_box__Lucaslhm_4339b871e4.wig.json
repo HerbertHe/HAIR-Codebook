@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "Octagon_generic_cable_box",
+    "wig_id": "9dc23919-ccd7-566f-a915-7fb300e8b907",
+    "brand": "Octagon",
+    "model": "Octagon_generic_cable_box",
+    "kind": "settopbox",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Cable_Boxes/Octagon/Octagon_generic_cable_box.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Octagon_generic_cable_box.ir",
+    "converted_from_sha256": "4339b871e4a0e80a334de8c1d889c5db916e6e9011a528f3065e778e089edbe1",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Mute",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

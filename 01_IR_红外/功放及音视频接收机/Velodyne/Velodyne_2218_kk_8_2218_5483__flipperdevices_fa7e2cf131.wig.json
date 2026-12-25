@@ -1,0 +1,114 @@
+{
+    "format": "hair-wig/3",
+    "name": "Velodyne_2218_kk_8_2218_5483",
+    "wig_id": "32fab16e-e6cc-5c69-89fb-27c5f2f1994a",
+    "brand": "Velodyne",
+    "model": "Velodyne_2218_kk_8_2218_5483",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Velodyne/Velodyne_2218_kk_8_2218_5483/Velodyne_2218_kk_8_2218_5483.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Velodyne_2218_kk_8_2218_5483.ir",
+    "converted_from_sha256": "fa7e2cf1312acc15ac1c643b5b58bd43b01c2c37f71c5e3ad3575c704c127938",
+    "signals": [
+        {
+            "alias": "down",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 0051 0008 001D 0007 006B 0008 0046 0008 001D 0008 0027 0008 0027 0008 0BDE 0007 0028 0007 0028 0007 001E 0007 006B 0007 0047 0007 0047 0008 0027 0007 0028 0007 0BDB",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "up",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 0055 0008 001D 0008 006A 0008 0047 0007 001E 0007 0027 0008 0022 0008 0BDE 0007 0028 0007 002D 0008 001D 0007 006B 0008 0046 0008 0047 0007 0027 0008 0022 0008 0BDB",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 006A 0008 001D 0008 006A 0008 0046 0008 001E 0007 001D 0008 006A 0008 0BDE 0008 0027 0007 0042 0008 001D 0008 006A 0008 0046 0008 0047 0007 001E 0007 006B 0007 0B37",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0012 0000 0007 0027 0008 001D 0008 001D 0008 006A 0008 0047 0007 001D 0008 001D 0008 0066 0007 0BDE 0008 0027 0008 0046 0008 001E 0007 006B 0007 0047 0007 0047 0008 001D 0007 0066 0008 0B89",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ok",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 0041 0008 001D 0008 006A 0008 0046 0008 001D 0008 0027 0008 0036 0008 0BDE 0008 0027 0007 006B 0008 001D 0007 006B 0008 0046 0008 0046 0008 0027 0008 0037 0007 0B89",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0012 0000 0007 0027 0008 0022 0008 001D 0008 006A 0008 0046 0008 001D 0008 001D 0008 005F 0008 0BDE 0008 0027 0007 004C 0008 001D 0008 006A 0008 0047 0007 0047 0007 001E 0007 0060 0007 0B8A",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "right",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 0046 0008 001D 0008 006A 0008 0047 0007 001D 0008 0027 0008 0032 0007 0BDE 0008 0027 0008 001D 0008 001D 0008 006A 0008 0047 0007 0047 0007 0028 0007 0032 0007 0BDC",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "menu",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 005A 0008 001D 0008 006B 0007 0047 0007 001E 0007 0027 0008 001D 0008 0BDE 0008 0027 0007 0032 0008 001D 0008 006B 0007 0047 0007 0047 0007 0028 0007 001E 0007 0BDB",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 0012 0000 0007 0027 0008 0032 0007 001E 0007 006B 0007 0047 0007 001E 0007 0037 0007 0037 0007 0BDF 0007 0027 0008 005B 0007 001E 0007 006B 0007 0047 0008 0046 0008 0036 0008 0036 0008 0B89",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "left",
+            "pronto": "0000 006D 0012 0000 0008 0027 0008 004B 0008 001D 0008 006A 0008 0046 0008 001D 0008 0027 0008 002C 0008 0BDE 0008 0027 0007 0023 0007 001E 0007 006B 0007 0047 0008 0046 0008 0027 0008 002C 0008 0BDB",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

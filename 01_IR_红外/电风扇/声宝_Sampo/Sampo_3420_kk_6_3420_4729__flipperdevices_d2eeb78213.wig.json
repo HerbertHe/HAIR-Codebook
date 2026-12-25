@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "Sampo_3420_kk_6_3420_4729",
+    "wig_id": "712edd41-6b2d-5f90-aa51-b9e31177d126",
+    "brand": "Sampo",
+    "model": "Sampo_3420_kk_6_3420_4729",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Sampo/Sampo_3420_kk_6_3420_4729/Sampo_3420_kk_6_3420_4729.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Sampo_3420_kk_6_3420_4729.ir",
+    "converted_from_sha256": "d2eeb78213d2cf97ccce6df8a94ef01c51e74a22106bc88a4ea5d9b74ecb3a85",
+    "signals": [
+        {
+            "alias": "timer",
+            "pronto": "0000 006D 0020 0000 0019 0047 0018 0047 004A 0018 0049 0017 0019 0047 0019 0047 004B 0017 0049 0018 0018 0047 004A 0018 0049 0017 0018 0048 0018 0047 0018 0047 0049 0018 0018 0047 0019 0049 0049 0018 0049 0018 0018 0047 0018 0047 0018 0047 004A 0018 0018 0049 0018 0047 0049 0017 0049 0018 0018 0049 0018 0047 0018 0047 0049 0017 0019 1DB3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 37900,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0020 0000 001A 0045 001A 0047 0049 0018 0049 0017 0018 0048 0019 0047 0049 0017 0049 0018 0018 0047 001A 0047 0049 0017 0049 0018 0049 0018 0019 0047 004A 0017 0019 0046 0019 0049 0019 0045 004B 0017 004A 0018 0049 0018 0018 0047 004A 0018 0018 0047 001A 0045 001A 0047 004A 0017 004A 0017 0049 0018 0019 0045 004B 0017 0018 1DAE",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 37900,
+                "source": "declared"
+            }
+        }
+    ]
+}

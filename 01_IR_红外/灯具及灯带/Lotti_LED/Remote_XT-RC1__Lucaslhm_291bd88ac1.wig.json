@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "Lotti_LED Remote_XT-RC1",
+    "wig_id": "e2f3713b-19b2-5a20-863d-6d2b7fb2b394",
+    "brand": "Lotti_LED",
+    "model": "Remote_XT-RC1",
+    "kind": "light",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/LED_Lighting/Lotti_LED/Remote_XT-RC1.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Remote_XT-RC1.ir",
+    "converted_from_sha256": "291bd88ac1933977f39d6b76ec7fc214d387da3a75b95842232ef4c25211e4df",
+    "signals": [
+        {
+            "alias": "On",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Off",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

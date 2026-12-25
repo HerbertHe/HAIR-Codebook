@@ -1,0 +1,84 @@
+{
+    "format": "hair-wig/3",
+    "name": "ASR_EMITTER1HD",
+    "wig_id": "f193cc08-13bb-56ba-ad32-a0a11998f0cb",
+    "brand": "ASR",
+    "model": "ASR_EMITTER1HD",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Audio_and_Video_Receivers/ASR/ASR_EMITTER1HD.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "ASR_EMITTER1HD.ir",
+    "converted_from_sha256": "32691e49534286c0185f99a7b05f56b04a0fbd8418a79f2272501b76f749b92b",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_up",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_dn",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Mute",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0040 0020 0020 0040 0040 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "SRC+",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "SRC-",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "SET",
+            "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0040 0020 0020 0020 0020 0020 0020 0040 0040 0020 0020 0040 0040 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

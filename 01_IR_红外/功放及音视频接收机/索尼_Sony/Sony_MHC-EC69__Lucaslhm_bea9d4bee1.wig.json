@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Sony_MHC-EC69",
+    "wig_id": "5b436a1c-d539-5d7f-b48f-771bd7e79024",
+    "brand": "Sony",
+    "model": "Sony_MHC-EC69",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Audio_and_Video_Receivers/Sony/Sony_MHC-EC69.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Sony_MHC-EC69.ir",
+    "converted_from_sha256": "bea9d4bee109ba2456a61599e44f581bbf5ce0a12bc5a3c600a7a888bcbff4c7",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0404",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_up",
+            "pronto": "0000 0068 000D 0000 0060 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 041C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol_dn",
+            "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0018 0030 0404",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

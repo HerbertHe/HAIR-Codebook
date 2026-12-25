@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Samsung_E6",
+    "wig_id": "e1b81294-84e0-5a44-a79f-6aa284ae1bac",
+    "brand": "Samsung",
+    "model": "Samsung_E6",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Samsung/Samsung_E6/Samsung_E6.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Samsung_E6.ir",
+    "converted_from_sha256": "79c562af474406c0224ceb729d7fb44954a8b6236dc0ffef63abef11a09507c4",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 00AB 00AB 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

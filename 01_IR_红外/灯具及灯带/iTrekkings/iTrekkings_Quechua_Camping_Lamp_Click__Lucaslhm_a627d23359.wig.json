@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "iTrekkings_Quechua_Camping_Lamp_Click",
+    "wig_id": "83cd12a3-21e9-5120-86e7-53665594904c",
+    "brand": "iTrekkings",
+    "model": "iTrekkings_Quechua_Camping_Lamp_Click",
+    "kind": "light",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/LED_Lighting/iTrekkings/iTrekkings_Quechua_Camping_Lamp_Click.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "iTrekkings_Quechua_Camping_Lamp_Click.ir",
+    "converted_from_sha256": "a627d2335955f5ab5ccd7042a3e9e7ff6cf2e543a7200330684e4cc70717aa96",
+    "signals": [
+        {
+            "alias": "Mode",
+            "pronto": "0000 006D 0024 0000 0163 00AC 0015 0019 0015 0019 0016 0018 0016 0018 0016 0019 0015 0019 0015 0019 0015 0019 0015 003F 0015 003F 0015 003F 0015 003F 0015 003F 0015 003F 0015 003F 0015 0040 0015 003F 0015 0019 0015 003F 0015 0019 0015 0019 0015 0019 0015 003F 0015 0019 0015 0019 0015 003F 0015 0019 0015 003F 0015 003F 0015 003F 0015 0019 0015 003F 0015 0607 0163 0055 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "Konka_90_mx_6_65_18",
+    "wig_id": "512ba2f5-0cdf-5dc5-8808-135399e0c7e0",
+    "brand": "Konka",
+    "model": "Konka_90_mx_6_65_18",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Konka/Konka_90_mx_6_65_18/Konka_90_mx_6_65_18.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Konka_90_mx_6_65_18.ir",
+    "converted_from_sha256": "09f633b445b6a8be7be8d2df3ed20d7cd804d8369e0186fea3ce9e0decc214fd",
+    "signals": [
+        {
+            "alias": "shake_wind",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0030 0010 0010 0030 0010 0030 0010 0030 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "timer",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0030 0010 0010 0030 0010 0030 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0528",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_speed",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_type",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0030 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

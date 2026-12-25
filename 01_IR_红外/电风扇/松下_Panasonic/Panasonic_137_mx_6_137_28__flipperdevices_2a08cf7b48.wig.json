@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_137_mx_6_137_28",
+    "wig_id": "535a753d-406a-542a-b52b-003b4afe91fc",
+    "brand": "Panasonic",
+    "model": "Panasonic_137_mx_6_137_28",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Panasonic/Panasonic_137_mx_6_137_28/Panasonic_137_mx_6_137_28.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_137_mx_6_137_28.ir",
+    "converted_from_sha256": "2a08cf7b48df061c135e99fb929e72dc0c5d95171046894ae2930b6ca1e22e22",
+    "signals": [
+        {
+            "alias": "power",
+            "pronto": "0000 0049 0018 0000 00BF 00BF 0030 008F 0030 008F 0030 0030 0030 008F 0030 008F 0030 008F 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 008F 0030 0030 0030 0030 0030 008F 0030 008F 0030 008F 0030 008F 0030 008F 0030 0030 0030 008F 0030 008F 0030 073F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56800,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_speed",
+            "pronto": "0000 0049 0018 0000 00BF 00BF 0030 008F 0030 008F 0030 0030 0030 008F 0030 008F 0030 008F 0030 008F 0030 008F 0030 008F 0030 008F 0030 008F 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 0030 008F 0030 008F 0030 008F 0030 073F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56800,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_type",
+            "pronto": "0000 0049 0018 0000 00BF 00BF 0030 008F 0030 008F 0030 0030 0030 008F 0030 008F 0030 008F 0030 0030 0030 0030 0030 008F 0030 008F 0030 008F 0030 0030 0030 0030 0030 0030 0030 008F 0030 008F 0030 0030 0030 0030 0030 0030 0030 008F 0030 008F 0030 008F 0030 073F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56800,
+                "source": "declared"
+            }
+        }
+    ]
+}

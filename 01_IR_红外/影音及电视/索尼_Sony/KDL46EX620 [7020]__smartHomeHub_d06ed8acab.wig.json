@@ -1,0 +1,274 @@
+{
+    "format": "hair-wig/3",
+    "name": "Sony KDL46EX620 [7020]",
+    "wig_id": "46eb8050-c8f8-537f-8835-f9084eebac4d",
+    "brand": "Sony",
+    "model": "KDL46EX620 [7020]",
+    "kind": "player",
+    "notes": "来源: https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/media_player/7020.json；仅软件格式验证，尚未在你的家电实机验证。 其他型号: KDL46EX620; RM-YD063。",
+    "origin": "converted:smartir",
+    "converted_from": "7020.json",
+    "converted_from_sha256": "d06ed8acabd43e41d60480516eeed9122ace34e6fd1cc337aca7ef5031d1a66e",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "On",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Off",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Mute",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Volume Up",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Volume Down",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Next Channel",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Previous Channel",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Up Arrow",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 002E 0017 0017 0017 002E 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Down Arrow",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 002E 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Left Arrow",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 002E 0017 0017 0017 002E 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Right Arrow",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 002E 0017 0017 0017 0017 0017 002E 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Input",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Ok",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Home",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources ...",
+            "pronto": "0000 006D 0010 0000 005B 0017 002E 0017 0017 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 002E 0017 002E 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 002E 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 0",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 1",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 2",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 3",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 4",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 5",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 6",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 7",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 8",
+            "pronto": "0000 006D 000D 0000 005B 0017 002E 0017 002E 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 9",
+            "pronto": "0000 006D 000D 0000 005B 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 002E 0017 0017 0017 0017 0017 0017 0017 0017 0017",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        }
+    ]
+}

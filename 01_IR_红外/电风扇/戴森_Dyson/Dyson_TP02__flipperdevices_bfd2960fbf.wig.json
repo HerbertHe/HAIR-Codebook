@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dyson_TP02",
+    "wig_id": "b1f8a293-5d81-51d0-b6b4-e5cdd88f1797",
+    "brand": "Dyson",
+    "model": "Dyson_TP02",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Dyson/Dyson_TP02/Dyson_TP02.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dyson_TP02.ir",
+    "converted_from_sha256": "bfd2960fbf98726d0c51904f0c78dffef3e029b6b9b976d1fd0c3a5e87dffb7a",
+    "signals": [
+        {
+            "alias": "POWER",
+            "pronto": "0000 006D 0022 0000 005A 0017 0024 002E 001F 0032 001F 0033 001E 0019 001F 001A 001E 0019 001E 0019 001E 001B 001E 001A 001E 001A 001F 0019 001F 0019 001F 0019 001F 0032 001F 0032 001F 0F3A 0058 0019 001F 0033 001F 0033 001F 0032 001F 0019 001F 0019 001F 0019 001F 0018 001F 001B 001F 001A 001F 0019 001F 0019 001F 0019 001F 0019 001F 0033 001E 0033 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Oscillate",
+            "pronto": "0000 006D 0023 0000 000F 0157 0057 0019 001F 0033 001F 0032 001F 0032 001F 0019 001F 0018 001F 0019 001E 0019 001E 0035 001E 001A 001F 0019 001F 0019 001F 0019 001F 0032 001F 0018 001F 0032 001F 0F22 0058 0019 001F 0033 001F 0033 001F 0032 001F 0019 001F 0019 001F 0019 001F 0018 001F 0034 001F 0019 001F 0019 001F 0019 001F 0019 001F 0032 001F 0019 001F 0032 001F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Increase",
+            "pronto": "0000 006D 0022 0000 0059 0017 0021 0030 0023 002E 0023 002E 0021 0017 0021 0016 0021 0016 001F 0018 001F 001A 0020 0032 0020 0019 001F 0032 001F 0019 001F 0032 001F 0032 001F 0018 001F 0F0A 0058 0019 001F 0033 001F 0032 001F 0032 001F 0019 001F 0019 001F 0018 001F 0018 001F 001B 001F 0033 001F 0019 001F 0032 001F 0019 001F 0032 001F 0032 001F 0018 001F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Decrease",
+            "pronto": "0000 006D 0022 0000 0058 0019 0020 0032 0020 0032 0020 0031 0020 0018 0020 0018 0020 0017 001F 0018 001F 0034 0020 0033 001F 0033 001F 0032 001F 0032 001F 0032 001F 0019 001F 0032 001F 0EBA 0058 0019 001F 0033 001F 0033 001F 0032 001F 0019 001F 0019 001F 0019 001F 0018 001F 0034 001F 0033 001F 0033 001F 0033 001F 0032 001F 0032 001F 0019 001F 0032 001F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

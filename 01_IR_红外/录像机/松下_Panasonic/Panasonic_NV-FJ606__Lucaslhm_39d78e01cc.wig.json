@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_NV-FJ606",
+    "wig_id": "58dba427-3a28-5a09-8bc1-8d79bd2b80fa",
+    "brand": "Panasonic",
+    "model": "Panasonic_NV-FJ606",
+    "kind": "player",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/VCR/Panasonic/Panasonic_NV-FJ606.ir；仅软件格式验证，尚未在你的家电实机验证。 5 个来源条目未转换；POWER: parsed protocol Kaseikyo is not encodable yet；VOL-: parsed protocol Kaseikyo is not encodable yet；NEXT: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_NV-FJ606.ir",
+    "converted_from_sha256": "39d78e01cc4f60f4c091a62fcafadcceda513b0abab4ffa3fadc3098fbb7cd74",
+    "signals": [
+        {
+            "alias": "VOL+",
+            "pronto": "0000 006D 0032 0000 0087 0041 0012 000F 0013 002F 0013 000E 0013 000E 0012 000F 0012 000F 0013 000E 0013 000E 0013 000F 0012 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0031 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

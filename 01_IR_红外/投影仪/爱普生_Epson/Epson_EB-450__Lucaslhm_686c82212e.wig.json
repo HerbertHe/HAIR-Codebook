@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Epson_EB-450",
+    "wig_id": "bdc11ae4-d127-5a63-a690-b32ef1a1f11c",
+    "brand": "Epson",
+    "model": "Epson_EB-450",
+    "kind": "projector",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Projectors/Epson/Epson_EB-450.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Epson_EB-450.ir",
+    "converted_from_sha256": "686c82212ea5b5d389ef9a3f851ef194d1b0afa221a16338eaf4386eb6faebb1",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

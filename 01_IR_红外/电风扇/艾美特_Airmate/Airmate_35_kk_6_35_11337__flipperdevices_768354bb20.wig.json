@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Airmate_35_kk_6_35_11337",
+    "wig_id": "0471ba4e-05d1-50e1-a0f5-c4258ecd6570",
+    "brand": "Airmate",
+    "model": "Airmate_35_kk_6_35_11337",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Airmate/Airmate_35_kk_6_35_11337/Airmate_35_kk_6_35_11337.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Airmate_35_kk_6_35_11337.ir",
+    "converted_from_sha256": "768354bb207f4bfe43719e33aaff19a2e2c15373f8e587aa14c72ec4e48b7281",
+    "signals": [
+        {
+            "alias": "wind_speed",
+            "pronto": "0000 006A 0024 0000 0031 0010 0030 000F 0010 002F 0031 000F 0031 000F 0010 002F 0010 002F 0010 002F 0010 002F 0031 0010 0010 002F 0010 012D 0031 000F 0031 000F 0010 002F 0031 000F 0031 0010 0010 002F 0010 002F 0010 002F 0010 002F 0031 000F 0010 002F 0011 012D 0031 000F 0031 000F 0010 002F 0031 000F 0031 000F 0010 002F 0010 002F 0010 002F 0010 002F 0031 000F 0010 002F 0010 0142",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 39160,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "shake_wind",
+            "pronto": "0000 006A 0024 0000 0031 000F 0031 000F 0010 002F 0031 000F 0031 000F 0031 000F 0011 002F 0010 002F 0010 002F 0010 002F 0031 000F 0031 010E 0031 000F 0031 000F 0010 002F 0031 000F 0031 000F 0031 000F 0010 002F 0010 002F 0010 002F 0010 002F 0031 000F 0031 010D 0031 000F 0031 000F 0011 002F 0031 000F 0031 000F 0031 000F 0010 002F 0010 002F 0010 002F 0010 002F 0031 000F 0031 011C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 39160,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "timer",
+            "pronto": "0000 006A 0024 0000 0031 000F 0031 000F 0010 002F 0031 000F 0031 000F 0011 002F 0010 002F 0011 002F 0010 002F 0010 002F 0010 002F 0031 010E 0031 000F 0031 000F 0010 002F 0031 000F 0031 000F 0011 002F 0010 002F 0010 002F 0010 002F 0010 002F 0011 002F 0031 010D 0031 000F 0031 000F 0011 002F 0031 000F 0031 000F 0011 002F 0010 002F 0011 002F 0010 002F 0010 002F 0011 002F 0031 011C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 39160,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006A 0024 0000 0031 000F 0031 000F 0011 002F 0031 000F 0031 000F 0011 002F 0011 002F 0031 000F 0011 002F 0011 002F 0012 002E 0011 012D 0031 000F 0031 000F 0011 002F 0031 000F 0031 000F 0011 002F 0010 002F 0031 000F 0011 002F 0010 002F 0010 002F 0011 012D 0031 000F 0031 000F 0011 002F 0031 000F 0031 000F 0011 002F 0011 002F 0031 000F 0011 002F 0010 002F 0010 002F 0011 0135",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 39160,
+                "source": "declared"
+            }
+        }
+    ]
+}

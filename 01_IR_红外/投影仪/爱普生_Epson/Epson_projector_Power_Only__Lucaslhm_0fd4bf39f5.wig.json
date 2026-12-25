@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Epson_projector_Power_Only",
+    "wig_id": "91303914-a54b-502b-90c0-3c9443f0b4c1",
+    "brand": "Epson",
+    "model": "Epson_projector_Power_Only",
+    "kind": "projector",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Projectors/Epson/Epson_projector_Power_Only.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Epson_projector_Power_Only.ir",
+    "converted_from_sha256": "0fd4bf39f53abe5038a81b5436486eac0950f93f3c49230850a16ed0dfc664d6",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0044 0000 014F 00A1 0014 003C 0014 003C 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 003C 0014 003C 0014 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 0014 0013 0014 0013 003D 0013 0014 0013 0014 0013 003D 0013 0014 0013 003D 0013 003D 0013 003D 0013 0014 0013 003D 0013 003D 0013 0014 0013 0544 014E 00A2 0013 003D 0013 003D 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 003D 0013 003D 0013 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 003D 0013 0014 0013 0014 0013 0014 0013 003D 0013 0015 0013 0014 0013 003D 0013 0014 0013 003D 0013 003D 0013 003D 0013 0014 0013 003D 0013 003D 0013 0014 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

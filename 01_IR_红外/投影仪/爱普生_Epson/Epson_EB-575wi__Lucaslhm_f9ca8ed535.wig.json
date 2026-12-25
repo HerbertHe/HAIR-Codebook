@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Epson_EB-575wi",
+    "wig_id": "320d13fc-66cc-5935-bdf9-2dd2a0bb8007",
+    "brand": "Epson",
+    "model": "Epson_EB-575wi",
+    "kind": "projector",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Projectors/Epson/Epson_EB-575wi.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Epson_EB-575wi.ir",
+    "converted_from_sha256": "f9ca8ed53591ce66484ff8b0640a66fcb2080108cd731c66468aeb3245d0ed9a",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

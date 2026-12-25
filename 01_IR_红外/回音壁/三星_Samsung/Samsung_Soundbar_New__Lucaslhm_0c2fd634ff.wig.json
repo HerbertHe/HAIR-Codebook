@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Samsung_Soundbar_New",
+    "wig_id": "b44d0e61-509f-5b57-bbe4-0dcaf25a3041",
+    "brand": "Samsung",
+    "model": "Samsung_Soundbar_New",
+    "kind": "soundbar",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/SoundBars/Samsung/Samsung_Soundbar_New.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Samsung_Soundbar_New.ir",
+    "converted_from_sha256": "0c2fd634ff39ec1414426da1d8ce2cc7d8b2732aefcf11c8f5d9d2dbf26f6d6d",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0027 0000 00AD 00AA 0014 0014 0013 0014 0013 0013 0013 0014 0013 003A 0013 003A 0013 0014 0013 0013 0013 003A 0013 003A 0013 003A 0013 003A 0013 0014 0013 0014 0013 0014 0013 0014 0013 00AB 0014 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0012 003A 0013 003A 0013 003A 0013 0014 0013 003A 0013 003A 0013 003A 0013 003A 0013 0014 0013 0013 0013 0014 0013 003A 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

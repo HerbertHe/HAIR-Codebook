@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Konka_90_mx_6_80_20",
+    "wig_id": "32561e94-4f10-5b87-9661-31bcc3e2f8d9",
+    "brand": "Konka",
+    "model": "Konka_90_mx_6_80_20",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Konka/Konka_90_mx_6_80_20/Konka_90_mx_6_80_20.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Konka_90_mx_6_80_20.ir",
+    "converted_from_sha256": "f32bce1f6a72c1d66edb4d302be1b9195f8de9d601fad49cadce380394a6ddb6",
+    "signals": [
+        {
+            "alias": "power",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0528",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

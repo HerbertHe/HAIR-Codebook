@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_Light_Tower_LSSQ0342",
+    "wig_id": "94852c4f-c77e-5c4f-aeef-31f1363c8115",
+    "brand": "Panasonic",
+    "model": "Panasonic_Light_Tower_LSSQ0342",
+    "kind": "player",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/VCR/Panasonic/Panasonic_Light_Tower_LSSQ0342.ir；仅软件格式验证，尚未在你的家电实机验证。 32 个来源条目未转换；Play: parsed protocol Kaseikyo is not encodable yet；Rewind: parsed protocol Kaseikyo is not encodable yet；Fast Forward: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_Light_Tower_LSSQ0342.ir",
+    "converted_from_sha256": "cefb43c7105b59f87c8440de4165f10c799e9f56e6d2d27bfd992fce998b33a5",
+    "signals": [
+        {
+            "alias": "Vol +",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Vol -",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "BrandUnknown Scrn_innov",
+    "wig_id": "0c93e63b-f76b-5218-947f-67191291e46f",
+    "brand": "BrandUnknown",
+    "model": "Scrn_innov",
+    "kind": "projector",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Projectors/BrandUnknown/Scrn_innov.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Scrn_innov.ir",
+    "converted_from_sha256": "55096476b0b323fd5f9f6a940b7af0e02e0bb96e2d9bd0e691a6c3a282cdd38f",
+    "signals": [
+        {
+            "alias": "Up",
+            "pronto": "0000 006D 000C 0000 0007 0112 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0113 0007 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Stop",
+            "pronto": "0000 006D 0024 0000 0007 0112 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0113 0007 0112 0007 085D 0007 0112 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0113 0007 0113 0007 085D 0007 0113 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0112 0007 0113 0007 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Down",
+            "pronto": "0000 006D 0024 0000 0007 0112 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0113 0007 00B6 0007 085D 0007 0113 0007 0112 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0113 0007 00B6 0007 085E 0007 0113 0007 0113 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 00B6 0007 0112 0007 00B6 0007 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Edenpure_RPE1500_A5093",
+    "wig_id": "9efd2a79-210b-5997-99a5-80a73bdd4f98",
+    "brand": "EdenPURE",
+    "model": "Edenpure_RPE1500_A5093",
+    "kind": "heater",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Heaters/EdenPURE/Edenpure_RPE1500_A5093.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Edenpure_RPE1500_A5093.ir",
+    "converted_from_sha256": "767929f3b394cbdd887394716a54f602d3e0aea41281d016f5b09b6e02d7fa96",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0012 0000 004C 00F8 004C 00F8 004C 0057 004C 0058 004C 00F8 004C 0058 004C 0058 004C 00F7 004C 094F 004C 00F8 004C 00F8 004C 0058 004C 0058 004C 00F8 004C 0058 004C 0058 004C 00F7 004C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Mode key",
+            "pronto": "0000 006D 001B 0000 004C 00F8 004C 00F8 004C 0057 004C 0058 004C 00F8 004C 0058 004C 00F9 004C 0056 004C 094E 004C 00F7 004C 00F8 004C 0057 004C 0058 004C 00F8 004C 0058 004C 00F9 004C 0056 004C 094F 004C 00F7 004C 00F8 004C 0057 004C 0058 004C 00F8 004C 0058 004C 00F9 004C 0056 004C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp Up",
+            "pronto": "0000 006D 0024 0000 004A 00F9 004A 00FA 004A 0059 004A 005A 004A 005A 004A 00FB 004A 005A 004A 00F9 004A 0951 004A 00F9 004A 00FA 004A 0059 004A 005A 004A 005A 004A 00FA 004A 005A 004A 00F9 004A 0951 004A 00F9 004A 00FA 004A 0059 004A 005A 004A 005A 004A 00FA 004A 005A 004A 00F9 004A 0951 004C 00F8 004C 00F8 004C 0058 004B 0058 004C 0058 004C 00F9 004C 0058 004C 00F7 004C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp Down",
+            "pronto": "0000 006D 0012 0000 004D 00F7 004D 00F8 004D 0057 004D 0058 004D 0058 004D 00F8 004D 00F9 004D 0056 004D 094F 004D 00F7 004D 00F8 004D 0057 004D 0058 004D 0058 004D 00F8 004D 00F9 004D 0056 004D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

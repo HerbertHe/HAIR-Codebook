@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Brandt_B3230HD_TV",
+    "wig_id": "8adfc187-5f2c-5821-b7cb-8a484dfdb2b4",
+    "brand": "Brandt",
+    "model": "Brandt_B3230HD_TV",
+    "kind": "tv",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/TVs/Brandt/Brandt_B3230HD_TV.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Brandt_B3230HD_TV.ir",
+    "converted_from_sha256": "42b09b32f768081712f82fea8bf38428911309e9b25d7865d6f4d49ecf9c60e0",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0157 00AA 0017 003F 0016 0015 0017 0014 0017 0014 0017 0015 0016 0015 0015 0014 0016 0016 0016 0015 0016 003F 0017 003F 0016 0040 0016 003F 0017 003F 0016 003F 0017 003F 0017 0015 0016 0015 0015 0014 0016 0016 0016 003F 0017 0015 0016 0015 0015 0015 0015 003F 0017 003F 0017 0040 0016 003F 0017 0015 0016 003F 0017 0040 0015 0016 003F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

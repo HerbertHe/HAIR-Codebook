@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "TERA_3178_kk_6_3178_4705",
+    "wig_id": "404565c4-ec61-5473-94d1-1c16dda6fd68",
+    "brand": "TERA",
+    "model": "TERA_3178_kk_6_3178_4705",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/TERA/TERA_3178_kk_6_3178_4705/TERA_3178_kk_6_3178_4705.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "TERA_3178_kk_6_3178_4705.ir",
+    "converted_from_sha256": "eb45e92ab7011731900082deefd443073dd3ece3bc82401b90fbf9a2808acbc2",
+    "signals": [
+        {
+            "alias": "wind_speed_r",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "wind_speed",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "power_r",
+            "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 0073 000A 0000 0020 0020 0040 0040 0020 0020 0040 0040 0040 0040 0020 0020 0020 0020 0020 0020 0020 0020 0040 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

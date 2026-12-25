@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Frico_PA2510E08",
+    "wig_id": "4e86d3e1-ae08-5f19-a989-a0a13b45af91",
+    "brand": "Frico",
+    "model": "Frico_PA2510E08",
+    "kind": "ac",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/ACs/Frico/Frico_PA2510E08.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Frico_PA2510E08.ir",
+    "converted_from_sha256": "f3f75432371c5cec6e3d7a7fbdd6d599d79a26ec46b7780566d81d350d8852c2",
+    "signals": [
+        {
+            "alias": "Fan_speed",
+            "pronto": "0000 006D 0009 0000 002A 004E 002A 004E 004F 0027 0029 0027 004F 0027 0050 0026 0029 004F 004F 0027 004F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Heat",
+            "pronto": "0000 006D 000A 0000 000D 0B51 002B 004C 002B 004C 0052 0024 002B 004E 002A 0026 0050 0026 002A 004E 0050 004F 0028 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "On_off",
+            "pronto": "0000 006D 000A 0000 000A 0B51 002B 004C 002B 004C 0051 004C 002B 0025 002B 0025 0051 0026 002A 0026 0050 0026 0029 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

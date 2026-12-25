@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_TX-P50C10E",
+    "wig_id": "3e89a9d5-e9f6-5f26-9ff5-3cf783d280ab",
+    "brand": "Panasonic",
+    "model": "Panasonic_TX-P50C10E",
+    "kind": "tv",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/TVs/Panasonic/Panasonic_TX-P50C10E.ir；仅软件格式验证，尚未在你的家电实机验证。 5 个来源条目未转换；Power: parsed protocol Kaseikyo is not encodable yet；Mute: parsed protocol Kaseikyo is not encodable yet；Ch_next: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_TX-P50C10E.ir",
+    "converted_from_sha256": "5eb7aaf91893fd443f0c4655d062e436c16c326ca6b0977b09a481a9995b65fe",
+    "signals": [
+        {
+            "alias": "Vol_up",
+            "pronto": "0000 006D 0033 0000 0009 156F 0087 0040 0013 0010 0013 0030 0013 000F 0012 0010 0012 0010 0013 000F 0013 000F 0013 0010 0012 0010 0012 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0031 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "format": "hair-wig/3",
+    "name": "Tridonic REMOTECONTROL_IR6",
+    "wig_id": "1473fa72-7faa-52c7-a16c-58db9ddfe0a8",
+    "brand": "Tridonic",
+    "model": "REMOTECONTROL_IR6",
+    "kind": "light",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/LED_Lighting/Tridonic/REMOTECONTROL_IR6.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "REMOTECONTROL_IR6.ir",
+    "converted_from_sha256": "8a33a4a053fab39ea803659be0b40a9d97925d013acb575209f245e0c470caaa",
+    "signals": [
+        {
+            "alias": "Power_on",
+            "pronto": "0000 006D 0004 0000 0025 001E 0046 0040 0024 001F 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Power_off",
+            "pronto": "0000 006D 0005 0000 0023 0021 0046 0040 0023 0020 0023 0021 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Brightness_up",
+            "pronto": "0000 006D 0005 0000 0025 001E 0047 003F 0025 001E 0025 001E 002E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Brightness_dn",
+            "pronto": "0000 006D 0005 0000 0026 001E 0045 0041 0024 001F 0025 001E 0036 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Auto",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0020 0040 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        },
+        {
+            "alias": "Set",
+            "pronto": "0000 0073 000B 0000 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0040 0040 0020 0020 0020 0020 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 36000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

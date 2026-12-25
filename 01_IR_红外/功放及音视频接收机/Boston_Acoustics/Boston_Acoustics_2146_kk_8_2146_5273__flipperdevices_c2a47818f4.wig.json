@@ -1,0 +1,164 @@
+{
+    "format": "hair-wig/3",
+    "name": "Boston_Acoustics_2146_kk_8_2146_5273",
+    "wig_id": "977f5da9-3a34-58a8-a9a1-6b64f2002a3e",
+    "brand": "Boston_Acoustics",
+    "model": "Boston_Acoustics_2146_kk_8_2146_5273",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Boston_Acoustics/Boston_Acoustics_2146_kk_8_2146_5273/Boston_Acoustics_2146_kk_8_2146_5273.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Boston_Acoustics_2146_kk_8_2146_5273.ir",
+    "converted_from_sha256": "c2a47818f45778432d17d57fc11ceeef5959ca3b4bccee66b4c3100399870914",
+    "signals": [
+        {
+            "alias": "aux",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 09D3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "LeftFrontSpeaker",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 0134 0012 0134 0012 0134 0012 08F9",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "RightRear",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 0134 0012 00C8 0012 0134 0012 08F9",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "RightFront",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 0134 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "DSS",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "dvd",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 0134 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "VCR Input",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 09D3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 0134 0012 0134 0012 0134 0012 088C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "CenterSpeaker",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 00C8 0012 09D3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 00C8 0012 00C8 0012 00C8 0012 0A40",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "5Channel",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 0134 0012 0134 0012 00C8 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Subwoofer",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 0134 0012 00C8 0012 00C8 0012 0966",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "LeftRearSpeaker",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 0134 0012 08F9",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 000C 0000 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 00C8 0012 0134 0012 00C8 0012 00C8 0012 00C8 0012 00C8 0012 0134 0012 09D3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

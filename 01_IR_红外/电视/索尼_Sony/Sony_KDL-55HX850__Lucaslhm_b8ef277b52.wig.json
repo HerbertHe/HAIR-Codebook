@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Sony_KDL-55HX850",
+    "wig_id": "188fad63-d3f4-52a1-b7ee-0a5c93edc33d",
+    "brand": "Sony",
+    "model": "Sony_KDL-55HX850",
+    "kind": "tv",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/TVs/Sony/Sony_KDL-55HX850.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Sony_KDL-55HX850.ir",
+    "converted_from_sha256": "b8ef277b529cff0cb1a3b5164a1e73b35b09eeda43a90f87756df7eb28612ce9",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 0068 000D 0000 0060 0018 0030 0018 0018 0018 0030 0018 0018 0018 0030 0018 0018 0018 0018 0018 0030 0018 0018 0018 0018 0018 0018 0018 0018 0404",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

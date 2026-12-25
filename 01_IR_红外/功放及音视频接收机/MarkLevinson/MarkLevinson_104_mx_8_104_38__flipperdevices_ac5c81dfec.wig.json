@@ -1,0 +1,94 @@
+{
+    "format": "hair-wig/3",
+    "name": "MarkLevinson_104_mx_8_104_38",
+    "wig_id": "6d00e4a7-e313-5091-a0d5-a4f18f8677d6",
+    "brand": "MarkLevinson",
+    "model": "MarkLevinson_104_mx_8_104_38",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/MarkLevinson/MarkLevinson_104_mx_8_104_38/MarkLevinson_104_mx_8_104_38.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "MarkLevinson_104_mx_8_104_38.ir",
+    "converted_from_sha256": "ac5c81dfecdaaaeb92bb5178f0a6d76961999a9af8657ca915c81c522283ab4b",
+    "signals": [
+        {
+            "alias": "pause_r",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 00BB 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+_r",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 00BB 011B 0005 011B 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 011B 0005 011B 0005 00BB 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "FF",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 00BB 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 011B 0005 011B 0005 00BB 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute_r",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 00BB 011B 0005 011B 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-_r",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 00BB 011B 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 00BB 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 000C 0000 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

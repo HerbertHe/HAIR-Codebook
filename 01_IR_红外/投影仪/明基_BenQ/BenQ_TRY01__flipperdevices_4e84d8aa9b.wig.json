@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "BenQ_TRY01",
+    "wig_id": "fe4b50bb-79c3-5235-bc6b-20a1e9f22c37",
+    "brand": "BenQ",
+    "model": "BenQ_TRY01",
+    "kind": "projector",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Projector/BenQ/BenQ_TRY01/BenQ_TRY01.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "BenQ_TRY01.ir",
+    "converted_from_sha256": "4e84d8aa9b9e6aad1491d806b070a346821f89c1476ec3365609d5825645cebc",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

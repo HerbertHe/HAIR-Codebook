@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Unknown Closet_LED_3W",
+    "wig_id": "47adc3c8-3e76-56e2-b332-e98caa566a82",
+    "brand": "Unknown",
+    "model": "Closet_LED_3W",
+    "kind": "light",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/LED_Lighting/Unknown/Closet_LED_3W.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Closet_LED_3W.ir",
+    "converted_from_sha256": "5cd322ae954398fe863fbf1c748fb9761054aa078d05755e57558b7db88b7b2f",
+    "signals": [
+        {
+            "alias": "ON",
+            "pronto": "0000 006D 0016 0000 0110 009B 0018 0036 0017 0036 0018 0036 0017 0036 0017 0036 0018 0036 0035 0019 0035 0019 0025 0029 0025 0029 0137 009B 0019 0036 0017 0036 0017 0036 0018 0036 0017 0036 0017 0036 0035 0019 0035 0019 0026 0028 0025 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "OFF",
+            "pronto": "0000 006D 0016 0000 0137 009B 0019 0036 0017 0036 0017 0036 0018 0036 0035 0019 0034 001A 0018 0036 0017 0036 0026 0028 0025 0029 0137 009B 0019 0036 0017 0036 0017 0036 0018 0036 0035 0019 0034 001A 0018 0036 0017 0036 0025 0029 0025 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "DIM",
+            "pronto": "0000 006D 0016 0000 0136 009B 0018 0036 0018 0036 0035 0019 0034 001A 0018 0036 0017 0036 0018 0036 0018 0036 0026 0028 0025 0029 0137 009B 0019 0036 0017 0036 0034 001A 0034 001A 0018 0036 0017 0036 0018 0036 0017 0036 0025 0029 0025 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "30MIN",
+            "pronto": "0000 006D 0016 0000 010F 009B 0035 001A 0034 001A 0018 0036 0017 0036 0018 0036 0018 0036 0017 0036 0018 0036 0025 0028 0026 0029 0137 009B 0035 001A 0034 001A 0018 0036 0017 0036 0018 0036 0017 0036 0017 0036 0018 0036 0025 0028 0026 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

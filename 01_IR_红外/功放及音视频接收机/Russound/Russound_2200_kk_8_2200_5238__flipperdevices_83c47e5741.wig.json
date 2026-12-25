@@ -1,0 +1,124 @@
+{
+    "format": "hair-wig/3",
+    "name": "Russound_2200_kk_8_2200_5238",
+    "wig_id": "91e14791-e4ff-56a1-80db-8f04697b6c5f",
+    "brand": "Russound",
+    "model": "Russound_2200_kk_8_2200_5238",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Russound/Russound_2200_kk_8_2200_5238/Russound_2200_kk_8_2200_5238.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Russound_2200_kk_8_2200_5238.ir",
+    "converted_from_sha256": "83c47e574196606913e082d933fd5cf73c75750acae572f00e1ecf498bb675f5",
+    "signals": [
+        {
+            "alias": "vcr2",
+            "pronto": "0000 006D 0005 0000 00CF 0067 0045 0042 0045 0042 0045 0042 0045 032B",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "aux1",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0042 0045 0042 008A 036D",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "cd",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0042 0045 0086 0045 036F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "loud",
+            "pronto": "0000 006D 0003 0000 00CF 0067 0045 0086 00D0 036C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "preset",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0042 0045 0042 00D0 0328",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0042 008A 0042 0045 036D",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0086 008A 0042 0045 032A",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "bass+",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0086 0045 0042 0045 036F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0003 0000 00CF 0067 0045 0086 008A 03B2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "bass-",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0086 0045 0042 008A 032A",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vcr1",
+            "pronto": "0000 006D 0004 0000 00CF 0067 0045 0042 0045 0042 0045 03B2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

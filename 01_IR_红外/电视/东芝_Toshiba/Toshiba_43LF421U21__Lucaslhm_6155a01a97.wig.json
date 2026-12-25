@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Toshiba_43LF421U21",
+    "wig_id": "e99da870-10e0-51a6-b1e8-8d661a1f60d3",
+    "brand": "Toshiba",
+    "model": "Toshiba_43LF421U21",
+    "kind": "tv",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/TVs/Toshiba/Toshiba_43LF421U21.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Toshiba_43LF421U21.ir",
+    "converted_from_sha256": "6155a01a97e142ae060c0ad53329c0f6e3cb665c7416a9452bf8090c24587a39",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

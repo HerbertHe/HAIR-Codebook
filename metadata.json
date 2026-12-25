@@ -1,0 +1,23 @@
+{
+  "snapshot": "2026-12-25",
+  "wig_files": 7483,
+  "ir_files": 7477,
+  "rf_433920000_files": 6,
+  "rf_315000000_files": 0,
+  "rf_315000000_reference_links": 1,
+  "ir_buttons": 205783,
+  "climate_states": 154558,
+  "rf_buttons": 45,
+  "partial": 97,
+  "unconverted": 149,
+  "sources": {
+    "flipperdevices/IRDB": 5330,
+    "Lucaslhm/Flipper-IRDB": 1661,
+    "smartHomeHub/SmartIR": 492
+  },
+  "validation": {
+    "HAIR_commit": "8ebb5fce58028a5839bc41c496e764569fc96d59",
+    "HAIR_version": "1.8.0",
+    "scope": "offline HAIR format parser; no physical appliance testing"
+  }
+}

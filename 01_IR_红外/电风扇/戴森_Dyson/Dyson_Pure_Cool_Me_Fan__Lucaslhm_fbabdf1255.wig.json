@@ -1,0 +1,54 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dyson_Pure_Cool_Me_Fan",
+    "wig_id": "00a1bc1e-db26-5ef9-a714-3d7867105058",
+    "brand": "Dyson",
+    "model": "Dyson_Pure_Cool_Me_Fan",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Dyson/Dyson_Pure_Cool_Me_Fan.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dyson_Pure_Cool_Me_Fan.ir",
+    "converted_from_sha256": "fbabdf12555560a750a0eddee858b384a7769ce00cf8190564e9a5f5e6b854f5",
+    "signals": [
+        {
+            "alias": "POWER",
+            "pronto": "0000 006D 0020 0000 0056 001A 0022 0016 0022 0016 0022 0015 0022 0031 0022 0016 0022 0016 0022 0015 001F 001A 0022 0031 0022 0017 0022 0016 0022 0016 0022 0016 0022 0016 0022 0016 0022 0016 0022 0016 0021 0032 0021 0016 0020 0034 001F 0018 001F 079B 0055 001A 001D 0036 0020 078F 0055 001A 001D 0036 001D 0790 0055 001A 001D 0035 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SPEED+",
+            "pronto": "0000 006D 001D 0000 0056 0019 001D 001B 001C 001A 001D 001A 001E 0035 001F 0018 001D 001A 001D 001A 001D 001A 001D 0036 001E 0019 001D 0036 001E 0019 001E 0035 001E 001A 001E 0035 001D 0036 001D 0036 001E 001A 001E 0035 001E 0035 001E 0035 001D 078F 0056 0019 001F 0035 001E 078E 0055 0019 001E 0036 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SPEED-",
+            "pronto": "0000 006D 001A 0000 0056 0018 001F 0019 001E 0018 001F 0018 001F 0034 001F 0018 001E 0019 001E 0019 001F 0019 001F 0035 001E 0019 001E 0034 001E 001B 001E 0035 001E 0036 001E 001A 001E 001B 001E 0035 001E 001A 001E 001A 001E 001A 001E 001A 001E 078B 0056 0019 001E 0035 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ROTATE",
+            "pronto": "0000 006D 001A 0000 0058 0017 001E 0019 001E 0019 001E 001A 001D 0036 001D 001A 001E 0019 001D 001A 001D 001A 001D 0036 001E 0019 001F 0019 001E 0034 001D 0036 001D 001A 001D 001A 001D 0036 001E 0035 001E 001A 001E 0035 001E 001A 001E 0035 001E 079E 0054 001A 001D 0036 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

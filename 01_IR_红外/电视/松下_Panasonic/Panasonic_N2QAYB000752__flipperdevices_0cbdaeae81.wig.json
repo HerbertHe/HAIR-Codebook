@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_N2QAYB000752",
+    "wig_id": "3c72c3e2-307c-5fd3-a7e9-55a29dd7d71c",
+    "brand": "Panasonic",
+    "model": "Panasonic_N2QAYB000752",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Panasonic/Panasonic_N2QAYB000752/Panasonic_N2QAYB000752.ir；仅软件格式验证，尚未在你的家电实机验证。 4 个来源条目未转换；Power: parsed protocol Kaseikyo is not encodable yet；Mute: parsed protocol Kaseikyo is not encodable yet；Ch_next: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_N2QAYB000752.ir",
+    "converted_from_sha256": "0cbdaeae81657574192eb50a6da7e95a3d5f97a4531a73e13d8ac2d726dd07a0",
+    "signals": [
+        {
+            "alias": "Vol_up",
+            "pronto": "0000 006D 0032 0000 0084 0042 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0032 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0031 0011 0010 0011 0031 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Vol_dn",
+            "pronto": "0000 006D 0032 0000 0086 0041 0012 000F 0012 0030 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 0030 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 0030 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 000F 0012 0030 0012 000F 0012 000F 0012 000F 0012 000F 0012 0030 0012 000F 0012 000F 0012 0030 0012 000F 0012 000F 0012 000F 0012 000F 0012 0030 0012 000F 0012 0030 0012 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

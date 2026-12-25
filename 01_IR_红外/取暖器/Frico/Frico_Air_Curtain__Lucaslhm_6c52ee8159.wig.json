@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Frico_Air_Curtain",
+    "wig_id": "1e643183-a1bc-5c91-94ea-01584e85c113",
+    "brand": "Frico",
+    "model": "Frico_Air_Curtain",
+    "kind": "heater",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Heaters/Frico/Frico_Air_Curtain.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Frico_Air_Curtain.ir",
+    "converted_from_sha256": "6c52ee8159c5bc515d2957627a1c20393dbd4cb94f66ce167c39d066409bf461",
+    "signals": [
+        {
+            "alias": "On_off",
+            "pronto": "0000 006D 000A 0000 000A 0B51 002B 004C 002B 004C 0051 004C 002B 0025 002B 0025 0051 0026 002A 0026 0050 0026 0029 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan_speed",
+            "pronto": "0000 006D 0009 0000 002A 004E 002A 004E 004F 0027 0029 0027 004F 0027 0050 0026 0029 004F 004F 0027 004F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Heat",
+            "pronto": "0000 006D 000A 0000 000D 0B51 002B 004C 002B 004C 0052 0024 002B 004E 002A 0026 0050 0026 002A 004E 0050 004F 0028 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

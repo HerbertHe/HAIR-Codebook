@@ -1,0 +1,34 @@
+{
+    "format": "hair-wig/3",
+    "name": "LG_R12AWN-NB11",
+    "wig_id": "dfa69225-8dc4-5b8a-adf6-0f174afbae5d",
+    "brand": "LG",
+    "model": "LG_R12AWN-NB11",
+    "kind": "ac",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/ACs/LG/LG_R12AWN-NB11.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "LG_R12AWN-NB11.ir",
+    "converted_from_sha256": "8cce0f60a499b6d40f0f9d9f54f53a74a72874afc9f1b5691751a0089d783b45",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 001E 0000 0150 0096 0018 0036 0014 0013 0014 0013 0015 0012 0015 0039 0015 0012 0014 0012 0014 0012 0013 003A 0014 003A 0015 0012 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 0013 0014 0014 0013 0013 0013 0013 0014 0013 003A 0015 0012 0013 003B 0014 0013 0013 0013 0014 0013 0013 003A 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Plasma",
+            "pronto": "0000 006D 001E 0000 014D 009A 0014 003A 0013 0014 0014 0013 0013 0014 0013 003A 0013 0014 0013 0014 0013 0014 0013 003A 0013 003A 0013 0014 0013 0014 0014 0013 0013 0014 0014 0013 0014 0013 0013 0014 0013 0014 0013 0014 0013 0014 0013 0014 0013 003A 0013 0014 0014 0039 0013 0014 0013 0014 0013 0014 0014 0039 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

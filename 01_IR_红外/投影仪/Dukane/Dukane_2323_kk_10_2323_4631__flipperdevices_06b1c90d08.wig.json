@@ -1,0 +1,104 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dukane_2323_kk_10_2323_4631",
+    "wig_id": "6a537d5d-62d8-5177-b402-4fa7b45ba04a",
+    "brand": "Dukane",
+    "model": "Dukane_2323_kk_10_2323_4631",
+    "kind": "projector",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Projector/Dukane/Dukane_2323_kk_10_2323_4631/Dukane_2323_kk_10_2323_4631.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dukane_2323_kk_10_2323_4631.ir",
+    "converted_from_sha256": "06b1c90d08f3abeab3cbe2de710aa4c4eaf7ee8a2af0dd660ec72e2a82815e9c",
+    "signals": [
+        {
+            "alias": "zoom_down",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "zoom_up",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 005F 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "right",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "left",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "down",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "up",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "menu",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 005F 001E 005F 001E 005F 001E 005F 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ok",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 005F 001E 005F 001E 0020 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 004A 0026 0000 01F7 00FC 001E 005F 001E 005F 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 005F 001E 0020 001E 005F 001E 0020 001E 0020 001E 0020 001E 0020 001E 0020 001E 0020 001E 005F 001E 0020 001E 005F 001E 005F 001E 005F 001E 08F9 01F7 007E 001E 1502 01F7 007E 001E 14D2",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 56110,
+                "source": "declared"
+            }
+        }
+    ]
+}

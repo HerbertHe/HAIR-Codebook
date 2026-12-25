@@ -1,0 +1,74 @@
+{
+    "format": "hair-wig/3",
+    "name": "Lasko_Heater_755320",
+    "wig_id": "32257702-d9b1-570c-b005-def7a6cab324",
+    "brand": "Lasko",
+    "model": "Lasko_Heater_755320",
+    "kind": "heater",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Heaters/Lasko/Lasko_Heater_755320.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Lasko_Heater_755320.ir",
+    "converted_from_sha256": "d260492595f71c4d72ff22e7118cf07a8b36a1e77276bd47c4ae8a90abb071c2",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 000F 002E 000F 002E 000F 002E 000F 002E 000F 002E 002E 000F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Timer",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 000F 002E 000F 002E 000F 002E 000F 002E 002E 000F 000F 002E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "High_Low",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 000F 002E 000F 002E 000F 002E 002E 000F 000F 002E 000F 002E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Oscillate",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 000F 002E 000F 002E 002E 000F 000F 002E 000F 002E 000F 002E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp-",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 002E 000F 000F 002E 000F 002E 000F 002E 000F 002E 000F 002E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp+",
+            "pronto": "0000 006D 000C 0000 002E 000F 002E 000F 000F 002E 002E 000F 002E 000F 000F 002E 000F 002E 002E 000F 000F 002E 000F 002E 000F 002E 000F 002E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

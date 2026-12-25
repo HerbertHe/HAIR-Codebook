@@ -1,0 +1,124 @@
+{
+    "format": "hair-wig/3",
+    "name": "Polaroid_49_mx_10_151_57",
+    "wig_id": "0898bcdd-d742-5c46-bd49-352bf59adb2d",
+    "brand": "Polaroid",
+    "model": "Polaroid_49_mx_10_151_57",
+    "kind": "projector",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Projector/Polaroid/Polaroid_49_mx_10_151_57/Polaroid_49_mx_10_151_57.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Polaroid_49_mx_10_151_57.ir",
+    "converted_from_sha256": "11ab371a43829ad40f37aa67f3e481840efe03036c24078254f14457fc330716",
+    "signals": [
+        {
+            "alias": "down",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "up",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "usb",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 003F 000D 003F 000D 003F 000D 003F 000D 003F 000D 003F 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "list",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "back",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ok",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 003F 000D 003F 000D 003F 000D 001B 000D 003F 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 001B 000D 001B 000D 003F 000D 001B 000D 003F 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "right",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "left",
+            "pronto": "0000 006D 0011 0000 000D 003F 000D 003F 000D 001B 000D 001B 000D 003F 000D 003F 000D 003F 000D 001B 000D 001B 000D 001B 000D 003F 000D 001B 000D 003F 000D 003F 000D 001B 000D 001B 000D 0391",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

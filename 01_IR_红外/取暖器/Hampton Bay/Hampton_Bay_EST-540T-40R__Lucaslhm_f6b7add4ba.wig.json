@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Hampton Bay Hampton_Bay_EST-540T-40R",
+    "wig_id": "41ce6530-e2a1-54c8-8bd5-9edfce2782c5",
+    "brand": "Hampton Bay",
+    "model": "Hampton_Bay_EST-540T-40R",
+    "kind": "heater",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Heaters/Hampton Bay/Hampton_Bay_EST-540T-40R.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Hampton_Bay_EST-540T-40R.ir",
+    "converted_from_sha256": "f6b7add4ba3ab658cf2e8f2e19f8cc76b802ca6bf4243462b21347ea2d21b1b8",
+    "signals": [
+        {
+            "alias": "POWER",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

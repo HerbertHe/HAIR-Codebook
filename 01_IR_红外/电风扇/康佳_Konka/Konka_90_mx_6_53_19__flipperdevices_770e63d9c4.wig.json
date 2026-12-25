@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Konka_90_mx_6_53_19",
+    "wig_id": "3f587275-a28e-5330-8c4c-6d495c1bd69e",
+    "brand": "Konka",
+    "model": "Konka_90_mx_6_53_19",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Konka/Konka_90_mx_6_53_19/Konka_90_mx_6_53_19.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Konka_90_mx_6_53_19.ir",
+    "converted_from_sha256": "770e63d9c498e84167026c998d8dd53c47e9360d77ce4411132ff039b201a98a",
+    "signals": [
+        {
+            "alias": "power",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0528",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_speed",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "wind_type",
+            "pronto": "0000 006D 000C 0000 0030 0010 0030 0010 0010 0030 0030 0010 0030 0010 0010 0030 0010 0030 0010 0030 0010 0030 0030 0010 0010 0030 0010 0549",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

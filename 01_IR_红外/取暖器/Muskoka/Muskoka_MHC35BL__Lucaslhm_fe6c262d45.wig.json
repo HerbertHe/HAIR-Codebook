@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "Muskoka_MHC35BL",
+    "wig_id": "1bb2f958-b6a1-5f41-8278-c51066b01b67",
+    "brand": "Muskoka",
+    "model": "Muskoka_MHC35BL",
+    "kind": "heater",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Heaters/Muskoka/Muskoka_MHC35BL.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Muskoka_MHC35BL.ir",
+    "converted_from_sha256": "fe6c262d4517ba989441f34dc486d24c8ef16b43844dee5f2c21fe899ee97bfb",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0018 0000 0011 002F 0030 0011 002F 0010 0011 0030 0010 0030 002F 0011 000F 0031 0010 002F 0030 0010 0010 0031 0010 0030 0010 052F 0011 002F 0030 0011 002F 0011 0010 002F 0011 002F 0011 002F 0011 0030 0010 0030 0010 002F 0011 002F 0011 0030 0010 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "BG Color",
+            "pronto": "0000 006D 0018 0000 0013 002C 0031 0010 0030 0010 0010 002F 0031 000F 0011 002F 0011 002F 0011 002F 0011 002F 0011 002F 0031 000F 0011 052F 0014 002C 0031 000F 0031 0010 0010 002F 0031 0010 0010 002F 0011 002F 0011 002F 0011 002F 0011 002F 0031 000F 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "FG Color",
+            "pronto": "0000 006D 0018 0000 0013 002D 002F 0011 002F 0011 0013 002D 0013 002D 002F 0011 0013 002D 0013 002D 0013 002D 0013 002D 002F 0011 0013 052D 0013 002D 002F 0012 002E 0011 0013 002D 0013 002D 0013 002D 0013 002D 0013 002D 0013 002D 0013 002D 0013 002D 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Heat",
+            "pronto": "0000 006D 0018 0000 0013 002D 0030 0010 0030 000F 0014 002C 0031 000F 0014 002D 0030 000F 0014 002C 0014 002C 0014 002C 0014 002D 0013 052C 0014 002C 0031 000F 0031 0010 0013 002C 0031 000F 0014 002C 0031 0010 0013 002C 0014 002D 0013 002D 0013 002C 0014 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Timer",
+            "pronto": "0000 006D 0018 0000 0014 002C 0030 0011 002F 0011 0013 002C 0014 002C 0030 0010 0030 0011 0013 002C 0014 002C 0014 002C 0014 002D 0013 052D 0010 002F 0030 0011 002F 0010 0011 002F 0011 002F 0030 0010 0030 0010 0011 002F 0011 0030 0013 002C 0011 002F 0014 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

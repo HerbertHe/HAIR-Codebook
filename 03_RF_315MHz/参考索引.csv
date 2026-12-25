@@ -1,0 +1,2 @@
+﻿媒介,设备分类,品牌中文,品牌原名,型号或码库ID,其他支持型号,来源仓库,源文件,源链接,许可,频率Hz,频率依据,按键数,空调状态数,格式,转换状态,跳过数,输出文件,说明
+RF,投影幕布,,Unknown,作者实测，型号未知,,HA Community,post-32,https://community.home-assistant.io/t/help-with-315mhz-remote-control/776304/32,CC BY-NC-SA 3.0 (forum content; link only),315000000,作者 315MHz SDR 采集与实际发送成功报告,3,0,hair-wig/5,仅列来源；不在 GPL 仓库分发,0,,作者报告实机成功；型号未注明。公开分享条款不兼容 GPL，故本项目仅保留原帖链接。

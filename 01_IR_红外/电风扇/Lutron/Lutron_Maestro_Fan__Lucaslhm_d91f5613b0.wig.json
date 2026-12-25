@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "Lutron_Maestro_Fan",
+    "wig_id": "741ca234-31a1-57f1-ad98-94818a248555",
+    "brand": "Lutron",
+    "model": "Lutron_Maestro_Fan",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Lutron/Lutron_Maestro_Fan.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Lutron_Maestro_Fan.ir",
+    "converted_from_sha256": "d91f5613b074979972732aeb1f2a8a65f06a7c93e90e56bad2b0e9c62432dd6c",
+    "signals": [
+        {
+            "alias": "FULL ON",
+            "pronto": "0000 0068 0006 0000 0335 0112 005B 016D 005B 0112 005B 00B6 005B 005B 01C8 01C8",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "OFF",
+            "pronto": "0000 0068 0006 0000 0335 0112 005B 016D 01C8 005B 005B 0112 005B 005B 005B 0223",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Raise",
+            "pronto": "0000 0068 0006 0000 0335 0112 005B 016D 005B 016D 005B 0112 005B 00B6 005B 0223",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Lower",
+            "pronto": "0000 0068 0006 0000 0335 0112 005B 016D 005B 016D 005B 016D 005B 00B6 005B 01C8",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Favorite",
+            "pronto": "0000 0068 0007 0000 0335 0112 005B 016D 005B 0112 005B 00B6 005B 005B 00B6 0112 005B 016D",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 40000,
+                "source": "declared"
+            }
+        }
+    ]
+}

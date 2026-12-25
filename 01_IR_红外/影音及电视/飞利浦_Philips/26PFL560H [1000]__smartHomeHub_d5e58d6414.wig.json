@@ -1,0 +1,165 @@
+{
+    "format": "hair-wig/3",
+    "name": "Philips 26PFL560H [1000]",
+    "wig_id": "a4bb9963-53f4-5b74-86b5-f7f359b32e9a",
+    "brand": "Philips",
+    "model": "26PFL560H [1000]",
+    "kind": "player",
+    "notes": "来源: https://github.com/smartHomeHub/SmartIR/blob/3dca407e3c475b57c02c08b97ae521a4ef0bbf43/codes/media_player/1000.json；仅软件格式验证，尚未在你的家电实机验证。 其他型号: 26PFL560H。",
+    "origin": "converted:smartir",
+    "converted_from": "1000.json",
+    "converted_from_sha256": "d5e58d641468e68f5bb4b005b0dd70d6f87dd96112ed5e21dfd0c90202e8d516",
+    "signals": [
+        {
+            "alias": "Off",
+            "pronto": "0000 006D 000C 0000 0022 0022 0044 0023 0020 0023 0020 0023 0022 0023 0020 0023 0020 0046 0022 0022 0022 0023 0020 0023 0044 0044 0022 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "On",
+            "pronto": "0000 006D 000D 0000 0020 0023 0022 0022 0044 0023 0020 0023 0022 0022 0022 0023 0020 0046 0022 0022 0022 0023 0020 0023 0020 0023 0022 0023 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Previous Channel",
+            "pronto": "0000 006D 000C 0000 0022 0023 0020 0023 0043 0023 0022 0023 0020 0023 0020 0023 0022 0044 0044 0023 0020 0023 0022 0022 0022 0046 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Next Channel",
+            "pronto": "0000 006D 000C 0000 0022 0022 0022 0023 0044 0022 0022 0022 0022 0023 0022 0022 0020 0046 0044 0023 0020 0023 0020 0023 0022 0022 0022 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Volume Down",
+            "pronto": "0000 006D 000C 0000 0020 0023 0046 0020 0024 0020 0020 0023 0020 0023 0022 0022 0022 0023 0020 0046 0047 001F 0022 0023 0020 0046 0022 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Volume Up",
+            "pronto": "0000 006D 000C 0000 0020 0023 0044 0022 0024 0020 0020 0023 0020 0023 0022 0023 0020 0023 0020 0046 0044 0022 0022 0023 0020 0023 0022 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Mute",
+            "pronto": "0000 006D 000C 0000 0022 0022 0044 0023 0020 0023 0022 0022 0022 0023 0020 0023 0022 0022 0022 0023 0020 0046 0020 0023 0046 0044 0022 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Ext 1",
+            "pronto": "0000 006D 000B 0000 0024 001F 0024 001F 0047 0020 0023 0020 0024 0042 0024 0020 0046 0020 0024 001F 0024 0043 0046 0020 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Ext 2",
+            "pronto": "0000 006D 000C 0000 0024 001F 0047 001F 0024 0020 0023 0020 0024 001F 0024 0020 0023 0043 0024 001F 0024 0020 0046 0020 0024 0042 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Vga",
+            "pronto": "0000 006D 000C 0000 0024 001F 0024 0020 0046 0020 0024 001F 0024 0043 0023 0020 0024 001F 0024 0020 0023 0020 0047 001F 0024 001F 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Hdmi",
+            "pronto": "0000 006D 000C 0000 0024 0020 0024 001F 0047 001F 0024 0020 0024 0042 0024 001F 0024 0020 0023 0020 0024 001F 0047 0020 0023 0043 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Hdmi Side",
+            "pronto": "0000 006D 000B 0000 0047 0043 0046 0020 0024 001F 0024 0042 0024 0020 0024 001F 0024 001F 0024 0020 0047 0042 0024 001F 0024 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Av Side",
+            "pronto": "0000 006D 000B 0000 0024 001F 0047 0020 0024 001F 0024 001F 0024 0043 0023 0020 0047 001F 0024 0020 0023 0043 0024 001F 0047 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 1",
+            "pronto": "0000 006D 000D 0000 0024 0020 0046 0020 0023 0020 0024 001F 0024 0020 0023 0020 0023 0020 0024 0020 0023 0020 0023 0020 0024 0020 0023 0043 0023 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        },
+        {
+            "alias": "Sources Channel 11",
+            "pronto": "0000 006D 000D 0000 0024 0020 0046 0020 0023 0020 0024 001F 0024 0020 0023 0020 0023 0020 0024 0020 0023 0020 0023 0020 0024 0020 0023 0043 0023 0000",
+            "send_count": 2,
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38029,
+                "source": "assumed"
+            }
+        }
+    ]
+}

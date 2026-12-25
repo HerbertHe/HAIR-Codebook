@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_TX_L42E5E",
+    "wig_id": "f3206fee-7b1c-5a96-a2b9-ea6972f0003c",
+    "brand": "Panasonic",
+    "model": "Panasonic_TX_L42E5E",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Panasonic/Panasonic_TX_L42E5E/Panasonic_TX_L42E5E.ir；仅软件格式验证，尚未在你的家电实机验证。 5 个来源条目未转换；Power: parsed protocol Kaseikyo is not encodable yet；Vol_up: parsed protocol Kaseikyo is not encodable yet；Vol_dn: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_TX_L42E5E.ir",
+    "converted_from_sha256": "73c32a986742cb03590e3e64073833d8751e3cb6aa94f0e562840bd32b3c331f",
+    "signals": [
+        {
+            "alias": "Ch_prev",
+            "pronto": "0000 006D 0032 0000 0081 003F 0012 0010 0010 002F 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0011 0010 0010 0010 0011 0010 0011 0010 0010 002F 0011 0010 0011 0010 0011 0010 0010 0010 0011 0010 0011 0010 0010 0010 0011 0010 0011 0010 0010 002F 0011 0010 0011 0010 0010 0010 0010 0010 0011 0010 0010 0010 0010 0010 0011 0010 0011 002F 0011 0010 0011 002E 0012 0010 0011 002F 0012 002F 0012 0010 0010 0010 0011 002F 0012 0010 0010 002F 0011 000F 0012 002E 0012 002F 0012 0010 0010 002F 0012 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

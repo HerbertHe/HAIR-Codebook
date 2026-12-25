@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Insignia_NS_RCFNA_21",
+    "wig_id": "f958e4a5-d0dc-502e-bfba-ab91199e7d60",
+    "brand": "Insignia",
+    "model": "Insignia_NS_RCFNA_21",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Insignia/Insignia_NS_RCFNA_21/Insignia_NS_RCFNA_21.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Insignia_NS_RCFNA_21.ir",
+    "converted_from_sha256": "7a9803fbc6950b34e8d4fd134e963dbc5f9eff679eba8ad9cde383d720927be5",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0015 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0040 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

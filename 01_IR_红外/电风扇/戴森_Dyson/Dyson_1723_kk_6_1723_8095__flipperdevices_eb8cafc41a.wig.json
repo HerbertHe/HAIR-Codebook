@@ -1,0 +1,74 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dyson_1723_kk_6_1723_8095",
+    "wig_id": "51d90d89-17f5-55d9-b332-07a431377f24",
+    "brand": "Dyson",
+    "model": "Dyson_1723_kk_6_1723_8095",
+    "kind": "fan",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Fan/Dyson/Dyson_1723_kk_6_1723_8095/Dyson_1723_kk_6_1723_8095.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dyson_1723_kk_6_1723_8095.ir",
+    "converted_from_sha256": "eb8cafc41a706242811989170201f5ce77b1ed33beb4a55ead7f5c04c2d0725a",
+    "signals": [
+        {
+            "alias": "fanspeed-",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003B 001D 003B 001D 001D 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 003B 001D 003B 001D 003B 001D 003A 001D 003A 001D 001D 001D 003A 001D 0EDB 0054 001E 001D 003B 001D 003B 001D 001D 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 003B 001D 003B 001D 003B 001D 003A 001D 003A 001D 001D 001D 003A 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "fanspeed+",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 001F 001D 003B 001D 001E 001D 003B 001D 001D 001D 003A 001D 001D 001D 001D 001D 0EDB 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 001F 001D 003B 001D 001E 001D 003B 001D 001D 001D 003A 001D 001D 001D 001D 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "TIMER-",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 003B 001D 001E 001D 001E 001D 003B 001D 003A 001D 001D 001D 003A 001D 0EDB 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 003B 001D 001E 001D 001E 001D 003B 001D 003A 001D 001D 001D 003A 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "TIMER+",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003A 001D 003B 001D 001E 001D 001E 001D 001D 001D 001D 001D 001D 001D 001F 001D 003B 001D 003B 001D 003B 001D 003B 001D 001D 001D 001D 001D 001D 001D 0EDB 0054 001E 001D 003A 001D 003B 001D 001E 001D 001E 001D 001D 001D 001D 001D 001D 001D 001F 001D 003B 001D 003B 001D 003B 001D 003B 001D 001D 001D 001D 001D 001D 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "shake_wind",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 001E 001D 003B 001D 001E 001D 003B 001D 001D 001D 003A 001D 001D 001D 0EDB 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001D 001D 001D 001D 001D 001D 003C 001D 001E 001D 003B 001D 001E 001D 003B 001D 001D 001D 003A 001D 001D 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0022 0000 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001E 001D 001D 001D 001D 001D 001F 001D 001E 001D 001E 001D 001E 001D 001E 001D 001D 001D 003A 001D 001D 001D 0EDB 0054 001E 001D 003B 001D 003B 001D 001E 001D 001D 001D 001E 001D 001D 001D 001D 001D 001F 001D 001E 001D 001E 001D 001E 001D 001E 001D 001D 001D 003A 001D 001D 001D 0026",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

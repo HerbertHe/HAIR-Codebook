@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "shinic_BP69D",
+    "wig_id": "1df4ccec-7d53-55ea-9cca-1bbfd38d4e36",
+    "brand": "Shinic",
+    "model": "shinic_BP69D",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Shinic/shinic_BP69D.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "shinic_BP69D.ir",
+    "converted_from_sha256": "c3b1dc081bfd6be7a577abf783624e29b809678f244b0e1263effafd3071e514",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 0011 002F 002F 0012 002E 0011 0011 002F 0011 002F 0011 002F 0011 002F 0011 002F 0011 002F 002F 0110",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Speed",
+            "pronto": "0000 006D 000C 0000 002E 0012 002E 0011 0010 0030 002F 0012 002E 0011 0010 0031 000F 0030 002F 0012 000F 0031 000F 0031 000F 0030 0010 012F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp +",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 0011 002F 002F 0012 002E 0011 0010 0030 0011 002F 0011 002F 002F 0012 0010 002F 0011 002F 0011 012E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Temp -",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 0010 0030 002F 0012 002E 0012 000F 0030 0010 0030 0010 0030 0010 0030 002F 0011 0010 0031 000F 013C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Airflow",
+            "pronto": "0000 006D 000C 0000 002F 0012 002E 0011 0010 0030 002F 0011 002F 0011 0011 002F 0011 002F 0011 002F 0011 002F 0011 0030 002E 0012 0010 013B",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "format": "hair-wig/3",
+    "name": "Whynter_AC",
+    "wig_id": "d2fa366f-d8d0-5974-ac87-4dcd6d71caf1",
+    "brand": "Whynter",
+    "model": "Whynter_AC",
+    "kind": "ac",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/ACs/Whynter/Whynter_AC.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Whynter_AC.ir",
+    "converted_from_sha256": "6f85f8398ed7b2d0af05012f8d3d41daec8a913fb69791e4f8722e1413217811",
+    "signals": [
+        {
+            "alias": "POWER",
+            "pronto": "0000 006D 0023 0000 001E 001B 006F 006E 001E 0053 001C 0055 001D 0052 001E 001C 001D 0053 001E 001B 001E 0053 001E 0053 001C 0053 001D 001C 001D 001C 001D 001B 001E 001B 001D 001B 001E 001C 001D 001C 001E 001B 001F 001B 0020 0019 001E 001B 001D 0053 001D 001B 001E 0053 001D 001B 001E 0053 001E 001B 001D 0053 001D 001B 001D 0053 001D 001C 001C 0053 001D 001B 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Off",
+            "pronto": "0000 006D 0023 0000 001E 001B 006F 006D 001D 001B 001E 001C 001D 0053 001E 001B 001E 0053 001C 001C 001D 0055 001D 0053 001C 001D 001D 0053 001C 001C 001D 001C 001D 001C 001D 001C 001C 001C 001D 001C 001D 001C 001D 001C 001C 0053 001E 001C 001D 0053 001D 001B 001E 0055 001C 001C 001D 0054 001D 001C 001D 0054 001D 001C 001C 0053 001D 001C 001D 001C 001D 001C 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Auto",
+            "pronto": "0000 006D 0023 0000 001D 001C 006F 006F 001C 0053 001E 0053 001C 0054 001D 001C 001D 0053 001E 001C 001D 0055 001C 0054 001D 0053 001D 001C 001D 001C 001C 001C 001D 001C 001C 001C 001E 001C 001C 001C 001D 001C 001C 001C 001D 0053 001D 001C 001C 0054 001C 001C 001D 0055 001E 001C 001C 0053 001D 001B 001E 0053 001C 001C 001E 0053 001D 001C 001D 001C 001E 001C 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "AC",
+            "pronto": "0000 006D 0023 0000 001D 001C 006F 006F 001B 0053 001F 0053 001D 0053 001E 001C 001C 0053 001D 0053 001D 0053 001E 0053 001C 001C 001E 001C 001C 001C 001D 001C 001C 001C 001E 001B 001D 001C 001D 001C 001C 001E 001D 001C 001D 0054 001D 001C 001C 0053 001D 001C 001D 0053 001E 001C 001C 0053 001D 001C 001D 0053 001C 001C 001D 0053 001D 0054 001D 001D 001D 001C 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Humidifier",
+            "pronto": "0000 006D 0023 0000 001D 001B 006F 006E 001E 0053 001C 0054 001C 0053 001D 001C 001D 0053 001D 001C 001C 0054 001F 0053 001D 001D 001D 001C 001C 0053 001D 001C 001D 001C 001D 001C 001C 001C 001D 001C 001D 001C 001D 001C 001C 0053 001D 001C 001D 0053 001E 001B 001D 0053 001F 001C 001C 0054 001C 001C 001C 0054 001D 001C 001D 0053 001E 0053 001C 0054 001D 001C 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan",
+            "pronto": "0000 006D 0023 0000 001E 001B 006F 006D 001D 0053 001D 001C 001C 0054 001C 001C 001D 0054 001D 001C 001D 0053 001E 0055 001D 001C 001D 0054 001D 001C 001C 001C 001D 001C 001D 001B 001D 001C 001D 001C 001D 001C 001C 001C 001D 0053 001D 001C 001D 0053 001C 001C 001D 0054 001D 001C 001E 0053 001D 001C 001D 0053 001C 001C 001E 001C 001D 001C 001D 001C 001C 001C 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan_speed",
+            "pronto": "0000 006D 0023 0000 001D 001B 0070 006D 001E 0053 001E 001B 001E 0053 001D 001B 001E 0053 001D 001C 001D 0052 001E 0053 001E 001B 001E 0055 001D 001C 001E 001B 001D 001B 001E 001B 001E 001C 001D 001C 001E 001B 001E 001B 001E 0053 001E 001B 001E 0053 001E 001B 001D 0053 001D 001C 001E 0053 001D 001E 001E 0051 001E 001B 001E 001C 001D 001C 001D 001C 001E 001B 0020 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "TEMP-",
+            "pronto": "0000 006D 0023 0000 001D 001B 0070 006D 001D 0053 001D 0053 001D 0054 001E 001C 001D 0053 001E 0053 001E 0052 001E 001C 001D 001C 001D 001C 001D 001D 001B 001C 001D 001C 001C 001C 001E 001C 001D 001C 001C 001C 001D 001C 001E 0055 001D 001C 001D 0053 001E 001C 001D 0053 001E 001B 001E 0053 001E 001C 001C 0053 001D 001C 001E 0053 001D 0053 001E 001C 001D 0053 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "TEMP+",
+            "pronto": "0000 006D 0023 0000 001C 001C 006F 006E 001C 0053 001D 0054 001E 0054 001D 001C 001C 0053 001D 0055 001C 0054 001D 0054 001C 001C 001D 001C 001D 001C 001C 001C 001D 001C 001C 001C 001E 001C 001D 001C 001D 001C 001C 001C 001F 0054 001D 001C 001C 0053 001D 001C 001D 0053 001E 001B 001D 0053 001D 001B 001E 0053 001C 001C 001D 0053 001D 0053 001E 001C 001D 001C 001F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

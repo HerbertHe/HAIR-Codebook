@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Panasonic_N2QAYB000715",
+    "wig_id": "ab356f53-e6c4-52a1-aec1-cf404ba5b0f7",
+    "brand": "Panasonic",
+    "model": "Panasonic_N2QAYB000715",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Panasonic/Panasonic_N2QAYB000715/Panasonic_N2QAYB000715.ir；仅软件格式验证，尚未在你的家电实机验证。 17 个来源条目未转换；Power: parsed protocol Kaseikyo is not encodable yet；Vol_up: parsed protocol Kaseikyo is not encodable yet；Vol_dn: parsed protocol Kaseikyo is not encodable yet",
+    "origin": "converted:flipper",
+    "converted_from": "Panasonic_N2QAYB000715.ir",
+    "converted_from_sha256": "0a9206e537229b3b331b56641f37976348db5636ebf9758db322e679da1df276",
+    "signals": [
+        {
+            "alias": "Red",
+            "pronto": "0000 006D 0064 0000 0088 003F 0014 000E 0014 002E 0015 000D 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 000E 0013 0030 0013 000E 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 0030 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 0030 0013 0030 0013 0030 0013 0B23 0087 0040 0013 000F 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 0030 0013 0030 0013 000F 0013 000F 0013 000F 0013 000F 0013 000F 0013 0030 0013 0030 0013 0030 0013 0030 0013 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

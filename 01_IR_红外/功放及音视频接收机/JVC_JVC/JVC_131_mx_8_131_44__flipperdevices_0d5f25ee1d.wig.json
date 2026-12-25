@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "JVC_131_mx_8_131_44",
+    "wig_id": "aecbf1b4-e792-56e3-beef-d37ad55cb387",
+    "brand": "JVC",
+    "model": "JVC_131_mx_8_131_44",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/JVC/JVC_131_mx_8_131_44/JVC_131_mx_8_131_44.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "JVC_131_mx_8_131_44.ir",
+    "converted_from_sha256": "0d5f25ee1dbc715dc890fbe026840374d5e871aef65f9bc7882e0910b7704f10",
+    "signals": [
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0012 0000 0143 00A2 0014 003C 0014 003C 0014 0014 0014 0014 0014 0014 0014 003C 0014 0014 0014 003C 0014 003C 0014 003C 0014 003C 0014 0014 0014 003C 0014 0014 0014 0014 0014 0014 0014 0411",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0012 0000 0143 00A2 0014 003C 0014 003C 0014 0014 0014 0014 0014 0014 0014 003C 0014 0014 0014 003C 0014 0014 0014 003C 0014 003C 0014 003C 0014 003C 0014 0014 0014 0014 0014 0014 0014 0411",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0012 0000 0143 00A2 0014 003C 0014 003C 0014 0014 0014 0014 0014 0014 0014 003C 0014 0014 0014 003C 0014 003C 0014 003C 0014 003C 0014 003C 0014 003C 0014 0014 0014 0014 0014 0014 0014 0411",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

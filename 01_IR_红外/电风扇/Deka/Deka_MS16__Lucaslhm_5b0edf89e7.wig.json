@@ -1,0 +1,94 @@
+{
+    "format": "hair-wig/3",
+    "name": "Deka_MS16",
+    "wig_id": "4c8d73c7-35aa-5202-96f1-bd39ebd738b7",
+    "brand": "Deka",
+    "model": "Deka_MS16",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Deka/Deka_MS16.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Deka_MS16.ir",
+    "converted_from_sha256": "5b0edf89e746e952811bcb13829371669d72eb06aac54ee734db7964f799eb8f",
+    "signals": [
+        {
+            "alias": "OFF",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 000F 0031 000F 0031 000F 0031 000F 0031 000F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SPEED 1",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0012 000F 0030 002F 0011 002F 0011 0011 002F 0011 002F 0011 002F 002F 0012 0010 002F 0011 002F 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SPEED 2",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 002F 0011 000F 0031 000F 0031 000F 0031 002F 0011 002F 0011 000F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SPEED 3",
+            "pronto": "0000 006D 000C 0000 002F 0012 002E 0011 0010 0030 002F 0011 002F 0012 000F 0030 0011 002F 0011 002F 0011 002F 0011 002F 002F 0011 0010 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "SWING",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 0010 0030 002F 0011 0010 002F 0030 0012 002E 0012 002E 0012 0010 002F 0011 002F 0011 002F 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "1HR",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 000F 0031 002F 0011 002F 0011 000F 0031 000F 0031 002F 0011 000F 0031 000F 0031 000F 0031 000F 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "3HR",
+            "pronto": "0000 006D 000C 0000 002F 0012 002E 0011 0011 002F 002F 0012 002E 0011 002F 0011 0011 002F 0011 002F 0011 002F 0011 002F 002F 0011 0011 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "6HR",
+            "pronto": "0000 006D 000C 0000 002F 0011 002F 0011 0010 0030 002F 0011 002F 0011 0010 0030 002F 0011 0010 0030 0011 002F 0011 002F 0010 0030 0010 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

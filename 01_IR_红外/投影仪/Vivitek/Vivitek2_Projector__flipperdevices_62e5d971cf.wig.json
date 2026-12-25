@@ -1,0 +1,24 @@
+{
+    "format": "hair-wig/3",
+    "name": "Vivitek2_Projector",
+    "wig_id": "c0f8d3ee-0308-57d6-bc4d-56085e68504e",
+    "brand": "Vivitek",
+    "model": "Vivitek2_Projector",
+    "kind": "projector",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/Projector/Vivitek/Vivitek2_Projector/Vivitek2_Projector.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Vivitek2_Projector.ir",
+    "converted_from_sha256": "62e5d971cffa93502abd56da24afa34f80418aea3448b197f2e1b260ca75b5ac",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0022 0000 0156 00AB 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0040 0015 0040 0015 0040 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0015 0040 0015 0015 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0040 0015 0015 0015 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "protocol"
+            }
+        }
+    ]
+}

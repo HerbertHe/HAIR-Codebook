@@ -1,0 +1,94 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dyson_Air_Multiplier",
+    "wig_id": "227da89e-b6d5-5e8b-abf1-5a267c45b4d4",
+    "brand": "Dyson",
+    "model": "Dyson_Air_Multiplier",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Dyson/Dyson_Air_Multiplier.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dyson_Air_Multiplier.ir",
+    "converted_from_sha256": "6b4747a0c7feb65acb907070bf82aa5e4c43f8d71b870b32107486c7201fdb25",
+    "signals": [
+        {
+            "alias": "POWER",
+            "pronto": "0000 006D 001D 0000 0055 001B 001C 001C 001C 001B 001D 001B 001D 001B 001D 001B 001D 0037 001D 001B 001D 001B 001D 0037 001D 001C 001B 001C 001C 001C 001D 001B 001C 001B 001D 001B 001C 001C 001C 0037 001D 0037 001D 0037 001D 0037 001D 001B 001D 0792 0055 001B 001C 0037 001D 0795 0054 001C 001C 0037 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Speed_up",
+            "pronto": "0000 006D 001D 0000 0055 001B 001D 001C 001C 001B 001D 001B 001D 001B 001D 001B 001C 0037 001D 001B 001C 001C 001C 0037 001C 001C 001D 0037 001D 001B 001D 0037 001D 001B 001D 0037 001D 0037 001D 001B 001D 001B 001D 001B 001D 0037 001D 0037 001D 07A7 0054 001C 001C 0038 001D 0796 0054 001B 001D 0037 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Speed_down",
+            "pronto": "0000 006D 001A 0000 0055 001B 001D 001C 001C 001B 001D 001B 001D 001B 001C 001B 001D 0037 001D 001B 001D 001B 001D 0037 001D 001B 001D 0037 001D 001B 001D 0037 001D 0037 001D 001B 001D 001C 001B 001C 001C 001C 001C 0037 001D 001C 001C 0037 001D 079D 0055 001B 001D 0037 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Rotate",
+            "pronto": "0000 006D 001D 0000 0054 001B 001D 001D 001B 001C 001C 001C 001C 001C 001C 001C 001C 0037 001D 001C 001C 001C 001C 0037 001D 001D 001C 001C 001C 0037 001D 0036 001D 001C 001C 001D 001C 0036 001D 001C 001C 001C 001C 001C 001C 0037 001D 001C 001C 0793 0054 001B 001D 0037 001D 0796 0055 001B 001D 0037 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Circulate",
+            "pronto": "0000 006D 001D 0000 0055 001B 001D 001C 001C 001B 001D 001B 001D 001B 001D 001C 001C 0037 001C 001B 001D 001B 001D 0037 001D 0037 001D 001B 001D 001B 001D 001B 001D 001B 001D 0037 001D 001C 001B 001B 001D 0037 001D 0037 001C 0037 001D 0037 001E 07A7 0054 001B 001D 0038 001B 0796 0054 001C 001C 0037 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Auto",
+            "pronto": "0000 006D 001D 0000 0055 001B 001C 001B 001D 001B 001D 001B 001D 001B 001C 001B 001D 0037 001B 001C 001C 001C 001B 0038 001C 0038 001C 001B 001D 0037 001C 001C 001C 0037 001D 001B 001E 001B 001D 001B 001D 001B 001C 001B 001D 001B 001C 001B 001D 0788 0054 001B 001D 0038 001C 0796 0055 001B 001D 0037 001C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Sleep",
+            "pronto": "0000 006D 001D 0000 0055 001B 001D 001C 001C 001B 001D 001B 001D 001B 001D 001B 001C 0037 001D 001B 001D 001B 001C 0037 001D 0037 001D 001B 001D 001B 001D 0037 001D 001B 001D 001B 001D 001C 001C 001C 001B 001B 001D 0037 001D 001B 001D 0037 001D 0793 0055 001B 001C 0038 001C 0795 0054 001B 001D 0037 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Info",
+            "pronto": "0000 006D 001A 0000 0053 001B 001D 001C 001B 001C 001C 001B 001C 001C 001C 001B 001D 0037 001C 001C 001C 001C 001C 0038 001C 0038 001D 001B 001C 0037 001C 0037 001D 001B 001D 0038 001B 0037 001D 0037 001D 001B 001D 001B 001D 0037 001C 001C 001C 078A 0054 001C 001C 0038 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

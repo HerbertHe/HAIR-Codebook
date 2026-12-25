@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "Rabbit_Air_Minusa2",
+    "wig_id": "e85adc84-6778-5b9a-ac65-84ee2e3f62a6",
+    "brand": "Rabbit_Air",
+    "model": "Rabbit_Air_Minusa2",
+    "kind": "airpurifier",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Air_Purifiers/Rabbit_Air/Rabbit_Air_Minusa2.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Rabbit_Air_Minusa2.ir",
+    "converted_from_sha256": "9eef25b96d0af6ebf16ba4dd2c8118c821ffcad9b2d165b78b04191585074aac",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 001C 0000 0097 0097 0026 004B 0027 0025 0026 0025 0025 004D 0026 0025 0025 004D 0026 0025 0025 004D 0026 0025 0027 004B 0026 0025 0027 004B 0026 004C 0026 0025 0026 004C 0026 0025 0026 004C 0026 004B 0027 0025 0026 0025 0025 004D 0026 004B 0027 004B 0026 004C 0071 0EBF 0233 00BD 00BD 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Speed",
+            "pronto": "0000 006D 001C 0000 0098 0097 0026 004B 0027 0025 0026 0025 0025 004D 0026 0025 0025 004D 0026 0025 0025 004D 0026 004B 0027 004B 0025 0027 0026 004B 0025 004D 0026 0025 0025 004D 0026 0025 0025 0027 0026 004B 0027 0025 0026 0025 0025 004D 0026 004B 0027 004B 0026 004C 0071 0EBF 0233 00BD 00BD 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Mode",
+            "pronto": "0000 006D 001C 0000 0096 0098 0025 004C 0026 0026 0025 0026 0025 004D 0025 0026 0025 004D 0025 0026 0025 004D 0025 004C 0026 0026 0025 004C 0026 004C 0025 004D 0025 0026 0025 004D 0025 0026 0025 0027 0025 0026 0025 004D 0025 0026 0025 004D 0025 004C 0026 004C 0025 004C 0071 0EC0 0232 00BE 00BD 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Mood_light",
+            "pronto": "0000 006D 001C 0000 0096 0098 0025 004C 0026 0026 0025 0026 0025 004D 0025 0026 0025 004D 0025 0026 0025 004D 0025 0026 0025 004D 0025 004C 0026 004C 0025 004D 0025 0026 0025 004D 0025 0026 0025 004D 0025 004C 0026 004C 0025 0026 0026 004C 0025 004D 0025 004C 0026 004C 0070 0EC0 0232 00BE 00BE 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Ion_generator",
+            "pronto": "0000 006D 001C 0000 0098 0097 0026 004B 0027 0025 0026 0025 0025 004D 0026 0024 0025 004D 0026 0025 0025 004D 0026 004C 0026 004B 0025 004D 0026 004B 0027 004B 0026 0026 0026 004B 0026 0025 0027 0025 0026 004B 0027 004B 0025 0027 0026 004B 0025 004D 0026 004B 0027 004B 0071 0EC0 0231 00BE 00BF 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "format": "hair-wig/3",
+    "name": "Da-Lite_ProjectorScreen",
+    "wig_id": "e2fff148-799f-53ff-b352-bfae567aa9df",
+    "brand": "Da-Lite",
+    "model": "Da-Lite_ProjectorScreen",
+    "kind": "projector",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Projectors/Da-Lite/Da-Lite_ProjectorScreen.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Da-Lite_ProjectorScreen.ir",
+    "converted_from_sha256": "77b3c00154884bc7ca319018db1c5d5ff2c9a23183c41196f0696d8cf2e3182e",
+    "signals": [
+        {
+            "alias": "Up",
+            "pronto": "0000 006D 000C 0000 0009 0118 0009 0118 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0009 00B5 0009 00B5 0008 00B5 0009 0118 0009 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Stop",
+            "pronto": "0000 006D 0024 0000 0009 0118 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 0118 0009 0118 0009 08CA 0009 0118 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 0118 0009 0118 0008 08CB 0009 0118 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 0118 0009 0118 0009 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Down",
+            "pronto": "0000 006D 0024 0000 0008 0118 0009 0118 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0009 00B5 0009 0118 0009 00B5 0009 08CA 0009 0118 0009 0118 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 00B5 0009 0118 0009 00B5 0009 08CA 0009 0118 0008 0118 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 00B5 0009 00B5 0008 0118 0009 00B5 0008 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

@@ -1,0 +1,114 @@
+{
+    "format": "hair-wig/3",
+    "name": "Proceed_115_mx_8_115_41",
+    "wig_id": "4055bb76-fdba-55fe-91b8-d8f6fa0b36c4",
+    "brand": "Proceed",
+    "model": "Proceed_115_mx_8_115_41",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Proceed/Proceed_115_mx_8_115_41/Proceed_115_mx_8_115_41.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Proceed_115_mx_8_115_41.ir",
+    "converted_from_sha256": "494dd39749a540a04d3957123987e3352ba1bf8da6da7cac043a2c1513973270",
+    "signals": [
+        {
+            "alias": "pause_r",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 00BB 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power_r",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 00BB 00BB 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+_r",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 00BB 00BB 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 00BB 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "FF",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 011B 0005 011B 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 00BB 0005 00BB 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 00BB 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute_r",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 00BB 00BB 0005 011B 0005 00BB 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-_r",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 00BB 00BB 0005 011B 0005 00BB 0005 011B 0005 00BB 0005 00BB 0005 00BB 0005 00BB 0005 063C 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 000B 0000 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 00BB 0005 011B 0005 011B 0005 00BB 0005 011B 0005 011B 0005 063C",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

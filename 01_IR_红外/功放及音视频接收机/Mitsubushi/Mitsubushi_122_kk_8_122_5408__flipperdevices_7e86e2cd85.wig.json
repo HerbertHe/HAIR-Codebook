@@ -1,0 +1,64 @@
+{
+    "format": "hair-wig/3",
+    "name": "Mitsubushi_122_kk_8_122_5408",
+    "wig_id": "76cb48b7-5c9b-5fa0-af7b-c5c4f97f23c7",
+    "brand": "Mitsubushi",
+    "model": "Mitsubushi_122_kk_8_122_5408",
+    "kind": "receiver",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/A_V_receiver/Mitsubushi/Mitsubushi_122_kk_8_122_5408/Mitsubushi_122_kk_8_122_5408.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Mitsubushi_122_kk_8_122_5408.ir",
+    "converted_from_sha256": "7e86e2cd854d7286f4d3acd59ec14058892fb53751e92862dc0a9bde5d222bc1",
+    "signals": [
+        {
+            "alias": "input",
+            "pronto": "0000 006D 0022 0000 000D 004D 000D 004D 000D 004D 000E 001E 000D 004D 000E 004C 000D 004D 000D 001F 000D 001F 000E 004C 000D 001F 000D 004D 000D 004D 000D 004D 000D 001F 000D 001F 000D 0398 000D 004D 000D 004D 000D 004D 000E 001E 000D 004D 000E 004C 000D 004D 000D 001F 000D 001F 000E 004C 000D 001F 000D 004D 000D 004D 000D 004D 000D 001F 000D 001F 000D 0398",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 006D 0022 0000 000D 004D 000E 004C 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 001F 000D 004D 000D 004D 000D 001F 000D 001F 000D 03C5 000D 004D 000E 004C 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 001F 000D 004D 000D 004D 000D 001F 000D 001F 000D 03C5",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 006D 0022 0000 000D 004D 000D 004D 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 004D 000D 001F 000D 004D 000D 001F 000D 001F 000C 05EC 000D 004D 000D 004D 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 004D 000D 001F 000D 004D 000D 001F 000D 001F 000D 019E",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 006D 0022 0000 000D 004D 000D 004D 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 001F 000C 001F 000D 004D 000E 001E 000D 001F 000D 05EF 000D 004D 000D 004D 000D 004D 000D 001F 000E 004C 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000E 001E 000D 001F 000D 001F 000D 004D 000E 001E 000D 001F 000D 01F7",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 006D 0033 0000 000D 004D 000D 004D 000F 004B 000E 001E 000F 004B 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000D 001F 000D 001F 000E 001E 000D 001F 000D 001F 000D 001F 000D 0409 000D 004D 000D 004D 000F 004B 000E 001E 000F 004B 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000D 001F 000D 001F 000E 001E 000D 001F 000D 001F 000D 001F 000D 0409 000D 004D 000D 004D 000F 004B 000E 001E 000F 004B 000D 004D 000D 004D 000D 001F 000D 001F 000D 004D 000D 001F 000D 001F 000E 001E 000D 001F 000D 001F 000D 001F 000C 044F",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

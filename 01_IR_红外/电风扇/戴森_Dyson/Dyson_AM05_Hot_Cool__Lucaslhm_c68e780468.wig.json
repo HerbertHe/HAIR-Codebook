@@ -1,0 +1,74 @@
+{
+    "format": "hair-wig/3",
+    "name": "Dyson_AM05_Hot_Cool",
+    "wig_id": "ea6b5978-2c08-5f4c-bbfb-00248276c359",
+    "brand": "Dyson",
+    "model": "Dyson_AM05_Hot_Cool",
+    "kind": "fan",
+    "notes": "来源: https://github.com/Lucaslhm/Flipper-IRDB/blob/677dcea60a8bcfb4071062bbb6bf518768505628/Fans/Dyson/Dyson_AM05_Hot_Cool.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Dyson_AM05_Hot_Cool.ir",
+    "converted_from_sha256": "c68e7804688eb42fed1e72d2c9d1e4e71a6a31bc29a802f031329fc9b57485a6",
+    "signals": [
+        {
+            "alias": "Power",
+            "pronto": "0000 006D 0011 0000 0058 001D 001F 003A 001F 001D 001D 001F 001D 003C 001D 001F 001D 001E 001D 001E 001D 0020 001D 001F 001D 001F 001E 001E 001E 001E 001E 001E 001E 001E 001E 001E 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Oscillate",
+            "pronto": "0000 006D 0022 0000 0058 001D 001F 0039 0020 001D 001D 001F 001D 003C 001D 001E 001E 001D 001D 001E 001D 003D 001D 001F 001D 003C 001D 001F 001E 003B 001E 001E 001E 003B 001E 001E 001D 0EC4 0055 001F 001E 003B 001E 001E 001E 001F 001D 003C 001D 001F 001D 001E 001D 001E 001D 003E 001D 001F 001D 003C 001D 001F 001D 003C 001D 001F 001D 003C 001D 001E 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Heat_hi",
+            "pronto": "0000 006D 0022 0000 0056 001E 001E 003B 001E 001E 001E 001E 001E 003B 001F 001C 001F 001C 001F 001C 001F 001F 001E 003B 001E 003B 001E 003B 001E 003B 001E 001E 001E 001D 001E 001D 001E 0EC3 0057 001E 001E 003B 001E 001E 001E 001E 001E 003B 001E 001E 001E 001D 001E 001D 001E 001F 001E 003B 001E 003B 001E 003B 001E 003B 001E 001E 001E 001D 001E 001D 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Heat_lo",
+            "pronto": "0000 006D 0022 0000 0057 001D 001F 003A 001F 001D 001F 001D 001F 003A 001D 001E 001D 001E 001D 001E 001D 003D 001D 003C 001D 001F 001D 001F 001D 003C 001D 003B 001D 001E 001D 003B 001D 0EA0 0055 001F 001D 003C 001D 001F 001D 001F 001D 003C 001D 001E 001D 001E 001D 001E 001D 003D 001D 003C 001E 001F 001D 001F 001C 003D 001D 003C 001D 001E 001D 003B 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan_down",
+            "pronto": "0000 006D 0022 0000 0056 001E 001E 003B 001E 001E 001E 001E 001F 0039 001F 001C 001F 001C 001F 001D 001E 003C 001E 003B 001E 003B 001E 003B 001E 003B 001E 003B 001E 003A 001E 001D 001E 0F05 0057 001E 001E 003B 001E 001E 001E 001E 001E 003B 001E 001E 001E 001D 001E 001D 001E 003D 001E 003B 001E 003B 001E 003B 001E 003B 001E 003B 001E 003A 001E 001D 001E 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "Fan_up",
+            "pronto": "0000 006D 0022 0000 0058 001D 001F 003A 001F 001D 001F 001D 001F 003A 001D 001E 001D 001E 001D 001E 001D 0020 001D 003C 001D 001F 001D 003C 001D 001F 001D 003B 001D 001E 001E 001D 001E 0ED9 0055 001F 001D 003C 001D 001F 001E 001E 001E 003B 001E 001E 001E 001D 001E 001D 001E 0020 001D 003C 001D 001F 001D 003C 001D 001F 001D 003C 001D 001E 001D 001E 001D 0000",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 38000,
+                "source": "declared"
+            }
+        }
+    ]
+}

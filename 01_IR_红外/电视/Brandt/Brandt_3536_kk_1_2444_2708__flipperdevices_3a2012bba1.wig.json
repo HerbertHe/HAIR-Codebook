@@ -1,0 +1,334 @@
+{
+    "format": "hair-wig/3",
+    "name": "Brandt_3536_kk_1_2444_2708",
+    "wig_id": "2a0cc684-5fa9-5826-93a1-689ee03a6215",
+    "brand": "Brandt",
+    "model": "Brandt_3536_kk_1_2444_2708",
+    "kind": "tv",
+    "notes": "来源: https://github.com/flipperdevices/IRDB/blob/f7b15366521cc81ba11b341538f0097bddbb748b/database/categories/TVs/Brandt/Brandt_3536_kk_1_2444_2708/Brandt_3536_kk_1_2444_2708.ir；仅软件格式验证，尚未在你的家电实机验证。",
+    "origin": "converted:flipper",
+    "converted_from": "Brandt_3536_kk_1_2444_2708.ir",
+    "converted_from_sha256": "3a2012bba16ee2f09560d115b3d3a69d41e5cc3283ea639689958a807307aa19",
+    "signals": [
+        {
+            "alias": "ch-_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ch+_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ch-",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "2_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "6_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "5_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "0",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "4",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "4_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "7",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "1",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "8",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "7_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "power",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "9",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "1_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol+",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "0_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "2",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "vol-_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "5",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "3_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "ch+",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "3",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "6",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "8_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "mute",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        },
+        {
+            "alias": "9_r",
+            "pronto": "0000 007E 0018 0000 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 06F3 0006 00BB 0006 011A 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 00BB 0006 011A 0006 00BB 0006 011A 0006 00BB 0006 06F3",
+            "ditto_count": 0,
+            "bypass_protocol": false,
+            "carrier": {
+                "hz": 33000,
+                "source": "declared"
+            }
+        }
+    ]
+}
